@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "HSK Quiz Context Sentences",
+  "version": "1.0.0",
+  "description": "Adds a 'See it in a sentence' button to the hsk-exam.com quiz, with a Gen Z example sentence for every HSK 1 word.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hsk-exam.com/quiz*",
+        "https://www.hsk-exam.com/quiz*"
+      ],
+      "js": ["sentences.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+.ctx-btn {
+  display: block;
+  margin: -0.25rem auto 1rem;
+  padding: 0.45rem 1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--blue, #1070B6);
+  background: var(--snow, #EFF6FD);
+  border: 1.5px solid var(--azure, #CCE6FE);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.ctx-btn:hover { background: var(--azure, #CCE6FE); border-color: var(--blue-light, #76A8D5); }
+.ctx-btn[hidden] { display: none; }
+
+.ctx-panel {
+  max-width: 520px;
+  margin: 0 auto 1.25rem;
+  padding: 0.9rem 1.1rem;
+  text-align: center;
+  background: var(--snow, #EFF6FD);
+  border-left: 4px solid var(--yellow, #FDD440);
+  border-radius: var(--radius-sm, 8px);
+}
+.ctx-panel[hidden] { display: none; }
+
+.ctx-zh {
+  font-family: var(--font-zh, 'PingFang SC', sans-serif);
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: var(--black, #333);
+}
+.ctx-zh mark {
+  background: var(--yellow, #FDD440);
+  color: inherit;
+  padding: 0 0.1em;
+  border-radius: 4px;
+}
+.ctx-speak {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0 0.3em;
+  vertical-align: middle;
+  opacity: 0.65;
+}
+.ctx-speak:hover { opacity: 1; }
+
+.ctx-py {
+  margin-top: 0.3rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--blue, #1070B6);
+}
+
+.ctx-en {
+  display: block;
+  width: 100%;
+  margin-top: 0.45rem;
+  padding: 0;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--black, #333);
+  background: none;
+  border: none;
+  cursor: default;
+  transition: filter 0.2s;
+}
+.ctx-en.ctx-blur {
+  filter: blur(5px);
+  cursor: pointer;
+  user-select: none;
+}

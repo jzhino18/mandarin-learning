@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HSK Daily Quiz</title>
+<style>
+:root {
+  --blue:#1070B6; --blue-dark:#0a5a96; --blue-light:#76A8D5; --yellow:#FDD440; --black:#333; --gray:#8a8f98;
+  --line:#e6edf5; --azure:#CCE6FE; --snow:#EFF6FD; --green:#2e9d5b; --green-bg:#e8f7ee; --red:#C0392B; --red-bg:#fdecea;
+  --font-zh:'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; background:#f4f8fc; color:var(--black); }
+.wrap { max-width:680px; margin:0 auto; padding:2rem 1rem 3rem; }
+.card { background:#fff; border-radius:14px; box-shadow:0 4px 16px rgba(16,112,182,0.10); overflow:hidden; }
+.card-head { background:var(--blue); color:#fff; padding:1.1rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.card-head h1 { margin:0; font-size:1.15rem; }
+.badge { background:rgba(255,255,255,0.2); border-radius:999px; padding:0.2rem 0.7rem; font-size:0.78rem; font-weight:700; white-space:nowrap; }
+.bar { height:6px; background:var(--line); }
+.bar div { height:100%; width:0; background:var(--yellow); transition:width 0.25s; }
+.meta { display:flex; justify-content:space-between; padding:0.7rem 1.5rem; font-size:0.85rem; color:var(--gray); background:var(--snow); }
+.body { padding:1.5rem; text-align:center; }
+.qnum { font-size:0.75rem; font-weight:700; letter-spacing:0.07em; color:var(--blue); text-align:left; margin-bottom:0.5rem; }
+.zh { font-family:var(--font-zh); font-size:3.2rem; font-weight:700; line-height:1.2; }
+.zh button, .speak { background:none; border:none; cursor:pointer; font-size:1.1rem; opacity:0.6; vertical-align:middle; padding:0 0.25em; }
+.zh button:hover, .speak:hover { opacity:1; }
+.py { color:var(--blue); font-style:italic; margin:0.3rem 0 1rem; }
+
+.ctx-btn { display:inline-block; margin:0 auto 1rem; padding:0.45rem 1rem; font:inherit; font-size:0.9rem; font-weight:600; color:var(--blue);
+  background:var(--snow); border:1.5px solid var(--azure); border-radius:999px; cursor:pointer; }
+.ctx-btn:hover { background:var(--azure); border-color:var(--blue-light); }
+.ctx-panel { max-width:520px; margin:0 auto 1.25rem; padding:0.9rem 1.1rem; background:var(--snow); border-left:4px solid var(--yellow); border-radius:8px; }
+.ctx-zh { font-family:var(--font-zh); font-size:1.35rem; line-height:1.5; }
+.ctx-zh mark { background:var(--yellow); color:inherit; padding:0 0.1em; border-radius:4px; }
+.ctx-py { margin-top:0.3rem; font-size:0.92rem; font-style:italic; color:var(--blue); }
+.ctx-en { display:block; width:100%; margin-top:0.45rem; padding:0; font:inherit; font-size:0.9rem; color:var(--black); background:none; border:none; cursor:default; transition:filter 0.2s; }
+.ctx-en.blur { filter:blur(5px); cursor:pointer; user-select:none; -webkit-user-select:none; }
+
+.question { font-weight:600; margin:0.25rem 0 1rem; }
+.options { display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; }
+.opt { position:relative; text-align:left; font:inherit; font-size:0.95rem; padding:0.9rem 1rem 0.9rem 2.4rem; border:1.5px solid var(--line); border-radius:10px; background:#fff; cursor:pointer; color:var(--black); transition:border-color 0.15s, background 0.15s; }
+.opt::before { content:attr(data-key); position:absolute; left:0.85rem; top:50%; transform:translateY(-50%); font-size:0.75rem; font-weight:700; color:var(--gray); }
+.opt:hover:not(:disabled) { border-color:var(--blue-light); background:var(--snow); }
+.opt:disabled { cursor:default; }
+.opt.correct { border-color:var(--green); background:var(--green-bg); }
+.opt.wrong { border-color:var(--red); background:var(--red-bg); }
+.feedback { margin-top:1rem; padding:0.75rem 1rem; border-radius:10px; font-weight:600; text-align:left; }
+.feedback.ok { background:var(--green-bg); color:var(--green); }
+.feedback.no { background:var(--red-bg); color:var(--red); }
+.nav { margin-top:1.25rem; display:flex; justify-content:space-between; align-items:center; min-height:2.6rem; }
+.btn { font:inherit; font-weight:700; font-size:0.95rem; padding:0.7rem 1.4rem; border-radius:10px; border:none; cursor:pointer; background:var(--blue); color:#fff; }
+.btn:hover { background:var(--blue-dark); }
+.btn.ghost { background:var(--snow); color:var(--blue); }
+.btn.ghost:hover { background:var(--azure); }
+.btn:disabled { opacity:0.45; cursor:default; }
+.link { font:inherit; font-size:0.85rem; color:var(--gray); background:none; border:none; cursor:pointer; text-decoration:underline; }
+.hint { margin-top:1rem; font-size:0.78rem; color:var(--gray); }
+
+.bank-stat { text-align:left; background:var(--snow); border-radius:12px; padding:0.9rem 1.1rem; margin-bottom:1.25rem; }
+.bank-stat .row { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; }
+.bank-stat strong { font-size:1.05rem; }
+.bank-stat .track { height:8px; background:#dbe7f3; border-radius:999px; margin-top:0.55rem; overflow:hidden; }
+.bank-stat .track div { height:100%; background:var(--green); border-radius:999px; }
+.section-label { text-align:left; font-size:0.75rem; font-weight:700; letter-spacing:0.07em; color:var(--blue); margin:0 0 0.5rem; }
+.days { display:grid; gap:0.6rem; margin-bottom:1rem; }
+.day { display:flex; justify-content:space-between; align-items:center; gap:1rem; text-align:left; font:inherit; padding:0.85rem 1rem; border:2px solid var(--line); border-radius:12px; background:#fff; cursor:pointer; color:var(--black); }
+.day.on { border-color:var(--blue); background:var(--snow); }
+.day .t { font-weight:700; }
+.day .d { font-size:0.8rem; color:var(--gray); margin-top:0.15rem; }
+.day .n { font-size:0.8rem; color:var(--gray); white-space:nowrap; text-align:right; }
+.day .n b { color:var(--green); }
+.toggle { display:flex; align-items:center; gap:0.5rem; justify-content:center; font-size:0.9rem; margin:0.5rem 0 1.25rem; cursor:pointer; }
+.start-actions { display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap; }
+
+.score-big { font-size:3.5rem; font-weight:800; color:var(--blue); margin:0.5rem 0 0; }
+.score-sub { color:var(--gray); margin-bottom:0.75rem; }
+.banked { display:inline-block; background:var(--green-bg); color:var(--green); font-weight:700; border-radius:999px; padding:0.35rem 0.9rem; margin-bottom:1.25rem; }
+.list { text-align:left; margin:1.5rem 0 0; border-top:1px solid var(--line); }
+.list h3 { font-size:0.95rem; margin:1rem 0 0.5rem; }
+.item { display:grid; grid-template-columns:auto 1fr; gap:0.15rem 0.9rem; padding:0.65rem 0; border-bottom:1px solid var(--line); font-size:0.9rem; }
+.item .w { font-family:var(--font-zh); font-size:1.4rem; font-weight:700; grid-row:span 2; align-self:center; min-width:3.2rem; }
+.item .m { font-weight:600; }
+.item .s { color:var(--gray); }
+.actions { display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap; }
+.empty { color:var(--gray); padding:1rem 0; }
+.error { background:var(--red-bg); color:var(--red); border-radius:10px; padding:0.8rem 1rem; text-align:left; }
+[hidden] { display:none !important; }
+
+@media (max-width:520px) {
+  .options { grid-template-columns:1fr; }
+  .zh { font-size:2.4rem; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- START -->
+  <section class="card" id="start">
+    <div class="card-head"><h1>HSK Daily Quiz</h1><span class="badge">HSK 1–2</span></div>
+    <div class="body">
+      <div class="error" id="load-error" hidden></div>
+      <div class="bank-stat">
+        <div class="row"><strong id="bank-count">0 words in your memory bank</strong><button class="link" id="btn-view-bank">View memory bank</button></div>
+        <div class="track"><div id="bank-track" style="width:0"></div></div>
+      </div>
+      <p class="section-label">PICK A DAY</p>
+      <div class="days" id="days"></div>
+      <label class="toggle"><input type="checkbox" id="skip-learned" checked> Skip words already in my memory bank</label>
+      <div class="start-actions">
+        <button class="btn" id="btn-start">Start quiz →</button>
+        <button class="btn ghost" id="btn-review">Review memory bank</button>
+      </div>
+      <div class="hint">A word goes into your memory bank when you get it right the first time it comes up in a session.</div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="card" id="quiz" hidden>
+    <div class="card-head"><h1 id="quiz-title">HSK Quiz</h1><span class="badge" id="quiz-badge">HSK 1</span></div>
+    <div class="bar"><div id="bar"></div></div>
+    <div class="meta"><span id="qof">Question 1 of 100</span><span>Score: <strong id="score">0</strong> · Banked: <strong id="banked-count">0</strong></span></div>
+    <div class="body">
+      <div class="qnum" id="qnum">QUESTION 1</div>
+      <div class="zh"><span id="word"></span><button type="button" id="say-word" title="Play the word" aria-label="Play the word">🔊</button></div>
+      <div class="py" id="pinyin"></div>
+
+      <button type="button" class="ctx-btn" id="ctx-btn" aria-expanded="false">💬 See it in a sentence</button>
+      <div class="ctx-panel" id="ctx-panel" hidden>
+        <div class="ctx-zh"><span id="ctx-zh"></span><button type="button" class="speak" id="say-sentence" title="Play the sentence" aria-label="Play the sentence">🔊</button></div>
+        <div class="ctx-py" id="ctx-py"></div>
+        <button type="button" class="ctx-en blur" id="ctx-en" title="Tap to show the translation"></button>
+      </div>
+
+      <div class="question">What does this word mean?</div>
+      <div class="options" id="options"></div>
+      <div class="feedback" id="feedback" hidden></div>
+      <div class="nav">
+        <button class="link" id="btn-quit">End session</button>
+        <button class="btn" id="btn-next" hidden>Next →</button>
+      </div>
+      <div class="hint">Keys: 1–4 to answer · Enter for next · S for the sentence</div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="card" id="result" hidden>
+    <div class="card-head"><h1 id="result-title">Your results</h1><span class="badge">HSK</span></div>
+    <div class="body">
+      <div class="score-big" id="pct">0%</div>
+      <div class="score-sub" id="score-sub"></div>
+      <div class="banked" id="banked-msg"></div>
+      <div class="actions">
+        <button class="btn" id="btn-retry-missed">Retry the ones I missed</button>
+        <button class="btn ghost" id="btn-home">Back to days</button>
+      </div>
+      <div class="list" id="missed"></div>
+    </div>
+  </section>
+
+  <!-- MEMORY BANK -->
+  <section class="card" id="bank" hidden>
+    <div class="card-head"><h1>Memory bank</h1><span class="badge" id="bank-badge">0 words</span></div>
+    <div class="body">
+      <div class="actions"><button class="btn ghost" id="btn-bank-home">Back to days</button></div>
+      <div class="list" id="bank-list"></div>
+    </div>
+  </section>
+
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const show = id => ['start', 'quiz', 'result', 'bank'].forEach(s => $(s).hidden = s !== id);
+
+let DAYS = [], LEARNED = {}, WORDLIST = [], selectedDay = null;
+
+// ---------- Data ----------
+async function loadState() {
+  try {
+    const [state, wl] = await Promise.all([
+      fetch('/api/state', { cache: 'no-store' }).then(r => r.json()),
+      WORDLIST.length ? Promise.resolve(null) : fetch('/data/wordlist.json').then(r => r.json()),
+    ]);
+    DAYS = state.days; LEARNED = state.learned;
+    if (wl) WORDLIST = wl.words;
+    $('load-error').hidden = true;
+  } catch (e) {
+    $('load-error').textContent = 'Could not reach the local server. Start it with "python3 server.py" in the mandarin-learning folder, then reload.';
+    $('load-error').hidden = false;
+  }
+  renderStart();
+}
+
+function renderStart() {
+  const total = WORDLIST.length || 500, n = Object.keys(LEARNED).length;
+  $('bank-count').textContent = n + ' of ' + total + ' words in your memory bank';
+  $('bank-track').style.width = (n / total * 100) + '%';
+  $('btn-review').disabled = n === 0;
+  const box = $('days'); box.textContent = '';
+  if (selectedDay == null && DAYS.length) {
+    // default: the first day that still has words to learn, else the newest
+    const open = DAYS.find(d => d.words.some(w => !LEARNED[w.id]));
+    selectedDay = (open || DAYS[DAYS.length - 1]).day;
+  }
+  [...DAYS].reverse().forEach(d => {
+    const learned = d.words.filter(w => LEARNED[w.id]).length;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'day' + (d.day === selectedDay ? ' on' : '');
+    const left = document.createElement('div');
+    const t = document.createElement('div'); t.className = 't'; t.textContent = d.title;
+    const dt = document.createElement('div'); dt.className = 'd';
+    dt.textContent = new Date(d.date + 'T12:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }) + ' · ' + d.words.length + ' words';
+    left.append(t, dt);
+    const right = document.createElement('div'); right.className = 'n';
+    right.innerHTML = '<b></b> learned';
+    right.querySelector('b').textContent = learned + '/' + d.words.length;
+    b.append(left, right);
+    b.onclick = () => { selectedDay = d.day; renderStart(); };
+    box.appendChild(b);
+  });
+}
+
+function renderBank() {
+  const ids = Object.keys(LEARNED);
+  $('bank-badge').textContent = ids.length + ' words';
+  const box = $('bank-list'); box.textContent = '';
+  if (!ids.length) { box.innerHTML = '<div class="empty">Nothing here yet. Words you get right on the first try land here.</div>'; return; }
+  const sentence = {};
+  DAYS.forEach(d => d.words.forEach(w => { if (!sentence[w.id]) sentence[w.id] = w.s; }));
+  const byDate = {};
+  ids.forEach(id => (byDate[LEARNED[id].learnedOn] ||= []).push(id));
+  Object.keys(byDate).sort().reverse().forEach(date => {
+    const h = document.createElement('h3');
+    h.textContent = new Date(date + 'T12:00').toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' }) + ' · ' + byDate[date].length + ' words';
+    box.appendChild(h);
+    byDate[date].forEach(id => box.appendChild(itemRow({ ...LEARNED[id], s: sentence[id] })));
+  });
+}
+
+function itemRow(c) {
+  const row = document.createElement('div'); row.className = 'item';
+  const w = document.createElement('div'); w.className = 'w'; w.textContent = c.w;
+  const m = document.createElement('div'); m.className = 'm'; m.textContent = c.r + ' · ' + c.m;
+  const s = document.createElement('div'); s.className = 's'; s.textContent = c.s ? c.s[0] + '  ' + c.s[2] : '';
+  row.append(w, m, s);
+  return row;
+}
+
+// ---------- Speech ----------
+function zhVoice() {
+  const voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  let zh = voices.filter(v => /^zh[-_](cn|hans)/i.test(v.lang));
+  if (!zh.length) zh = voices.filter(v => /^zh/i.test(v.lang));
+  return zh.find(v => /tingting|google/i.test(v.name)) || zh[0] || null;
+}
+function speak(text) {
+  if (!window.speechSynthesis) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const v = zhVoice();
+  if (v) u.voice = v;
+  u.lang = v ? v.lang : 'zh-CN';
+  u.rate = 0.85;
+  speechSynthesis.speak(u);
+}
+
+// ---------- Quiz ----------
+let session = null;
+let sentenceOpen = localStorage.getItem('hskQuizSentenceOpen') === '1';
+
+// Split a meaning into its senses so "to see" never sits next to "to see, to look"
+const senses = m => m.toLowerCase().replace(/[()]/g, '').split(/[,;]\s*/).map(s => s.trim()).filter(Boolean);
+function makeQuestion(card) {
+  const mine = senses(card.m);
+  const pool = shuffle(WORDLIST.filter(c => c.level === card.level && !senses(c.m).some(s => mine.includes(s)))).map(c => c.m);
+  const opts = shuffle([card.m, ...[...new Set(pool)].slice(0, 3)]);
+  return { card, opts, correct: opts.indexOf(card.m) };
+}
+
+// mode: 'new' (counts toward the memory bank), 'retry' or 'review' (practice only)
+function startQuiz(cards, title, day, mode) {
+  if (!cards.length) { alert('Every word in this day is already in your memory bank. Untick "Skip words already in my memory bank" to practise them anyway.'); return; }
+  session = { questions: shuffle(cards.slice()).map(makeQuestion), idx: 0, score: 0, missed: [], learned: [], title, day, mode, answered: 0, saved: false };
+  $('quiz-title').textContent = title;
+  $('quiz-badge').textContent = mode === 'new' ? 'Counts to memory bank' : 'Practice';
+  show('quiz');
+  render();
+}
+
+function setSentence(open) {
+  sentenceOpen = open;
+  localStorage.setItem('hskQuizSentenceOpen', open ? '1' : '0');
+  $('ctx-panel').hidden = !open;
+  $('ctx-btn').textContent = open ? '💬 Hide sentence' : '💬 See it in a sentence';
+  $('ctx-btn').setAttribute('aria-expanded', String(open));
+}
+
+function render() {
+  const q = session.questions[session.idx], c = q.card;
+  session.current = { answered: false };
+  $('bar').style.width = Math.round(session.idx / session.questions.length * 100) + '%';
+  $('qof').textContent = 'Question ' + (session.idx + 1) + ' of ' + session.questions.length;
+  $('qnum').textContent = 'QUESTION ' + (session.idx + 1) + ' · HSK ' + c.level;
+  $('score').textContent = session.score;
+  $('banked-count').textContent = session.learned.length;
+  $('word').textContent = c.w;
+  $('pinyin').textContent = c.r;
+
+  const zh = c.s[0], at = zh.indexOf(c.w), el = $('ctx-zh');
+  el.textContent = '';
+  if (at < 0) el.append(zh);
+  else {
+    el.append(zh.slice(0, at));
+    const mark = document.createElement('mark'); mark.textContent = c.w; el.append(mark);
+    el.append(zh.slice(at + c.w.length));
+  }
+  $('ctx-py').textContent = c.s[1];
+  $('ctx-en').textContent = c.s[2];
+  $('ctx-en').classList.add('blur');
+  setSentence(sentenceOpen);
+
+  const box = $('options'); box.textContent = '';
+  q.opts.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'opt'; b.dataset.key = i + 1; b.textContent = o;
+    b.onclick = () => answer(i);
+    box.appendChild(b);
+  });
+  $('feedback').hidden = true;
+  $('btn-next').hidden = true;
+}
+
+function answer(i) {
+  if (!session || session.current.answered) return;
+  session.current.answered = true;
+  session.answered++;
+  const q = session.questions[session.idx];
+  const btns = [...document.querySelectorAll('.opt')];
+  btns.forEach(b => b.disabled = true);
+  btns[q.correct].classList.add('correct');
+  const fb = $('feedback');
+  if (i === q.correct) {
+    session.score++;
+    const firstTime = session.mode === 'new' && !LEARNED[q.card.id];
+    if (firstTime) bankWord(q.card);
+    fb.className = 'feedback ok';
+    fb.textContent = firstTime ? '✓ Correct! Added to your memory bank.' : '✓ Correct!';
+  } else {
+    btns[i].classList.add('wrong');
+    session.missed.push(q.card);
+    fb.className = 'feedback no'; fb.textContent = '✗ Not quite. ' + q.card.w + ' means: ' + q.card.m;
+  }
+  fb.hidden = false;
+  $('score').textContent = session.score;
+  $('ctx-en').classList.remove('blur');
+  $('btn-next').textContent = session.idx === session.questions.length - 1 ? 'See results →' : 'Next →';
+  $('btn-next').hidden = false;
+  $('btn-next').focus();
+}
+
+function bankWord(card) {
+  LEARNED[card.id] = { w: card.w, r: card.r, m: card.m, day: session.day, learnedOn: new Date().toLocaleDateString('en-CA') };
+  session.learned.push(card.id);
+  $('banked-count').textContent = session.learned.length;
+  fetch('/api/learned', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ day: session.day, word: { id: card.id, w: card.w, r: card.r, m: card.m } }),
+  }).catch(() => console.warn('Could not save', card.id));
+}
+
+function sessionPayload() {
+  return JSON.stringify({
+    day: session.day, title: session.title, answered: session.answered, correct: session.score,
+    learned: session.learned, missed: session.missed.map(c => c.id),
+  });
+}
+function saveSession(viaBeacon) {
+  if (!session || session.saved || !session.answered) return;
+  session.saved = true;
+  if (viaBeacon && navigator.sendBeacon) navigator.sendBeacon('/api/session', sessionPayload());
+  else fetch('/api/session', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: sessionPayload() }).catch(() => {});
+}
+
+function next() {
+  if (!session || !session.current.answered) return;
+  if (session.idx < session.questions.length - 1) { session.idx++; render(); } else { showResult(); }
+}
+
+function showResult() {
+  saveSession(false);
+  show('result');
+  const s = session, total = s.answered, pct = total ? Math.round(s.score / total * 100) : 0;
+  $('result-title').textContent = 'Results: ' + s.title;
+  $('pct').textContent = pct + '%';
+  $('score-sub').textContent = s.score + ' of ' + total + ' correct' + (s.missed.length ? ' · ' + s.missed.length + ' to review' : '');
+  $('banked-msg').hidden = s.mode !== 'new';
+  $('banked-msg').textContent = '+' + s.learned.length + ' words added to your memory bank · ' + Object.keys(LEARNED).length + ' total';
+  $('btn-retry-missed').hidden = !s.missed.length;
+  const box = $('missed'); box.textContent = '';
+  if (!s.missed.length) return;
+  const h = document.createElement('h3'); h.textContent = 'Words to review'; box.appendChild(h);
+  s.missed.forEach(c => box.appendChild(itemRow(c)));
+}
+
+// ---------- Events ----------
+$('btn-start').onclick = () => {
+  const d = DAYS.find(x => x.day === selectedDay);
+  if (!d) return;
+  const skip = $('skip-learned').checked;
+  const cards = skip ? d.words.filter(w => !LEARNED[w.id]) : d.words;
+  startQuiz(cards, d.title, d.day, d.kind === 'review' && !skip ? 'review' : 'new');
+};
+$('btn-review').onclick = () => {
+  const cards = [];
+  DAYS.forEach(d => d.words.forEach(w => { if (LEARNED[w.id] && !cards.some(c => c.id === w.id)) cards.push(w); }));
+  startQuiz(shuffle(cards).slice(0, 50), 'Memory bank review', null, 'review');
+};
+$('btn-next').onclick = next;
+$('btn-quit').onclick = () => { if (session.answered) showResult(); else { show('start'); renderStart(); } };
+$('ctx-btn').onclick = () => setSentence(!sentenceOpen);
+$('ctx-en').onclick = () => $('ctx-en').classList.remove('blur');
+$('say-word').onclick = () => speak(session.questions[session.idx].card.w);
+$('say-sentence').onclick = () => speak(session.questions[session.idx].card.s[0]);
+$('btn-retry-missed').onclick = () => startQuiz(session.missed.slice(), session.title + ' (missed)', session.day, 'retry');
+$('btn-home').onclick = () => { show('start'); loadState(); };
+$('btn-view-bank').onclick = () => { renderBank(); show('bank'); };
+$('btn-bank-home').onclick = () => { show('start'); renderStart(); };
+window.addEventListener('pagehide', () => saveSession(true));
+
+document.addEventListener('keydown', e => {
+  if ($('quiz').hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (/^[1-4]$/.test(e.key)) answer(+e.key - 1);
+  else if (e.key === 'Enter') { if (session.current.answered) { e.preventDefault(); next(); } }
+  else if (e.key.toLowerCase() === 's') setSentence(!sentenceOpen);
+});
+
+loadState();
+</script>
+</body>
+</html>

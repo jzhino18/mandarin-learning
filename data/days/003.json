@@ -1,0 +1,1208 @@
+{
+ "day": 3,
+ "date": "2026-12-27",
+ "title": "Day 3 · HSK 1",
+ "kind": "new",
+ "words": [
+  {
+   "id": "hsk1:能",
+   "w": "能",
+   "r": "néng",
+   "m": "can, be able to",
+   "level": 1,
+   "s": [
+    "我能进来吗？",
+    "Wǒ néng jìnlái ma?",
+    "May I come in?"
+   ]
+  },
+  {
+   "id": "hsk1:你们",
+   "w": "你们",
+   "r": "nǐmen",
+   "m": "you plural",
+   "level": 1,
+   "s": [
+    "你们几位？",
+    "Nǐmen jǐ wèi?",
+    "How many in your group?"
+   ]
+  },
+  {
+   "id": "hsk1:年",
+   "w": "年",
+   "r": "nián",
+   "m": "year; measure word for years",
+   "level": 1,
+   "s": [
+    "我在这儿住了三年。",
+    "Wǒ zài zhèr zhù le sān nián.",
+    "I've lived here for three years."
+   ]
+  },
+  {
+   "id": "hsk1:您",
+   "w": "您",
+   "r": "nín",
+   "m": "you",
+   "level": 1,
+   "s": [
+    "您贵姓？",
+    "Nín guìxìng?",
+    "May I ask your surname?"
+   ]
+  },
+  {
+   "id": "hsk1:牛奶",
+   "w": "牛奶",
+   "r": "niúnǎi",
+   "m": "milk",
+   "level": 1,
+   "s": [
+    "我要一杯热牛奶。",
+    "Wǒ yào yì bēi rè niúnǎi.",
+    "I'd like a hot milk."
+   ]
+  },
+  {
+   "id": "hsk1:女",
+   "w": "女",
+   "r": "nǚ",
+   "m": "female",
+   "level": 1,
+   "s": [
+    "女厕所在楼上。",
+    "Nǚ cèsuǒ zài lóu shàng.",
+    "The women's restroom is upstairs."
+   ]
+  },
+  {
+   "id": "hsk1:女儿",
+   "w": "女儿",
+   "r": "nǚ’ér",
+   "m": "daughter",
+   "level": 1,
+   "s": [
+    "她女儿很可爱。",
+    "Tā nǚ'ér hěn kě'ài.",
+    "Her daughter is so cute."
+   ]
+  },
+  {
+   "id": "hsk1:女朋友",
+   "w": "女朋友",
+   "r": "nǚpéngyou",
+   "m": "girlfriend",
+   "level": 1,
+   "s": [
+    "这是我女朋友。",
+    "Zhè shì wǒ nǚpéngyou.",
+    "This is my girlfriend."
+   ]
+  },
+  {
+   "id": "hsk1:女士",
+   "w": "女士",
+   "r": "nǚshì",
+   "m": "lady, Ms.",
+   "level": 1,
+   "s": [
+    "女士，请这边走。",
+    "Nǚshì, qǐng zhèbiān zǒu.",
+    "This way, please, ma'am."
+   ]
+  },
+  {
+   "id": "hsk1:七",
+   "w": "七",
+   "r": "qī",
+   "m": "seven",
+   "level": 1,
+   "s": [
+    "一个星期有七天。",
+    "Yí gè xīngqī yǒu qī tiān.",
+    "There are seven days in a week."
+   ]
+  },
+  {
+   "id": "hsk1:钱",
+   "w": "钱",
+   "r": "qián",
+   "m": "money",
+   "level": 1,
+   "s": [
+    "我没带钱。",
+    "Wǒ méi dài qián.",
+    "I didn't bring any money."
+   ]
+  },
+  {
+   "id": "hsk1:请",
+   "w": "请",
+   "r": "qǐng",
+   "m": "please",
+   "level": 1,
+   "s": [
+    "请等一下。",
+    "Qǐng děng yíxià.",
+    "Please wait a moment."
+   ]
+  },
+  {
+   "id": "hsk1:请问",
+   "w": "请问",
+   "r": "qǐngwèn",
+   "m": "may I ask",
+   "level": 1,
+   "s": [
+    "请问，地铁站在哪儿？",
+    "Qǐngwèn, dìtiě zhàn zài nǎr?",
+    "Excuse me, where's the subway station?"
+   ]
+  },
+  {
+   "id": "hsk1:去年",
+   "w": "去年",
+   "r": "qùnián",
+   "m": "last year",
+   "level": 1,
+   "s": [
+    "我去年来的中国。",
+    "Wǒ qùnián lái de Zhōngguó.",
+    "I came to China last year."
+   ]
+  },
+  {
+   "id": "hsk1:人",
+   "w": "人",
+   "r": "rén",
+   "m": "person",
+   "level": 1,
+   "s": [
+    "今天人不多。",
+    "Jīntiān rén bù duō.",
+    "It's not busy today."
+   ]
+  },
+  {
+   "id": "hsk1:日",
+   "w": "日",
+   "r": "rì",
+   "m": "measure word for days; (sun)",
+   "level": 1,
+   "s": [
+    "今天是我的生日。",
+    "Jīntiān shì wǒ de shēngrì.",
+    "Today's my birthday."
+   ]
+  },
+  {
+   "id": "hsk1:上",
+   "w": "上",
+   "r": "shàng",
+   "m": "up, above; to go up",
+   "level": 1,
+   "s": [
+    "书在桌子上。",
+    "Shū zài zhuōzi shang.",
+    "The book is on the table."
+   ]
+  },
+  {
+   "id": "hsk1:上班",
+   "w": "上班",
+   "r": "shàngbān",
+   "m": "to go to work",
+   "level": 1,
+   "s": [
+    "我坐地铁上班。",
+    "Wǒ zuò dìtiě shàngbān.",
+    "I take the subway to work."
+   ]
+  },
+  {
+   "id": "hsk1:上课",
+   "w": "上课",
+   "r": "shàngkè",
+   "m": "to attend class",
+   "level": 1,
+   "s": [
+    "我们八点上课。",
+    "Wǒmen bā diǎn shàngkè.",
+    "Class starts at eight."
+   ]
+  },
+  {
+   "id": "hsk1:上午",
+   "w": "上午",
+   "r": "shàngwǔ",
+   "m": "morning",
+   "level": 1,
+   "s": [
+    "上午我有事。",
+    "Shàngwǔ wǒ yǒu shì.",
+    "I've got something on this morning."
+   ]
+  },
+  {
+   "id": "hsk1:上学",
+   "w": "上学",
+   "r": "shàngxué",
+   "m": "to go to school",
+   "level": 1,
+   "s": [
+    "孩子们去上学了。",
+    "Háizimen qù shàngxué le.",
+    "The kids have gone to school."
+   ]
+  },
+  {
+   "id": "hsk1:少",
+   "w": "少",
+   "r": "shǎo",
+   "m": "few, little; to lack",
+   "level": 1,
+   "s": [
+    "少放点儿盐。",
+    "Shǎo fàng diǎnr yán.",
+    "Go easy on the salt."
+   ]
+  },
+  {
+   "id": "hsk1:谁",
+   "w": "谁",
+   "r": "shéi/shuí",
+   "m": "who",
+   "level": 1,
+   "s": [
+    "谁在外边？",
+    "Shéi zài wàibian?",
+    "Who's outside?"
+   ]
+  },
+  {
+   "id": "hsk1:什么",
+   "w": "什么",
+   "r": "shénme",
+   "m": "what",
+   "level": 1,
+   "s": [
+    "这是什么？",
+    "Zhè shì shénme?",
+    "What's this?"
+   ]
+  },
+  {
+   "id": "hsk1:生病",
+   "w": "生病",
+   "r": "shēngbìng",
+   "m": "to get sick",
+   "level": 1,
+   "s": [
+    "我生病了，不去上班。",
+    "Wǒ shēngbìng le, bú qù shàngbān.",
+    "I'm sick, so I'm not going to work."
+   ]
+  },
+  {
+   "id": "hsk1:十",
+   "w": "十",
+   "r": "shí",
+   "m": "ten",
+   "level": 1,
+   "s": [
+    "我十分钟后到。",
+    "Wǒ shí fēnzhōng hòu dào.",
+    "I'll be there in ten minutes."
+   ]
+  },
+  {
+   "id": "hsk1:时候",
+   "w": "时候",
+   "r": "shíhou",
+   "m": "moment, time",
+   "level": 1,
+   "s": [
+    "你什么时候有空？",
+    "Nǐ shénme shíhou yǒu kòng?",
+    "When are you free?"
+   ]
+  },
+  {
+   "id": "hsk1:事",
+   "w": "事",
+   "r": "shì",
+   "m": "matter, thing",
+   "level": 1,
+   "s": [
+    "你有什么事？",
+    "Nǐ yǒu shénme shì?",
+    "What can I do for you?"
+   ]
+  },
+  {
+   "id": "hsk1:书店",
+   "w": "书店",
+   "r": "shūdiàn",
+   "m": "bookstore",
+   "level": 1,
+   "s": [
+    "书店在二楼。",
+    "Shūdiàn zài èr lóu.",
+    "The bookstore is on the second floor."
+   ]
+  },
+  {
+   "id": "hsk1:水",
+   "w": "水",
+   "r": "shuǐ",
+   "m": "water",
+   "level": 1,
+   "s": [
+    "我想喝水。",
+    "Wǒ xiǎng hē shuǐ.",
+    "I'd like some water."
+   ]
+  },
+  {
+   "id": "hsk1:水果",
+   "w": "水果",
+   "r": "shuǐguǒ",
+   "m": "fruit",
+   "level": 1,
+   "s": [
+    "我每天吃水果。",
+    "Wǒ měi tiān chī shuǐguǒ.",
+    "I eat fruit every day."
+   ]
+  },
+  {
+   "id": "hsk1:睡觉",
+   "w": "睡觉",
+   "r": "shuìjiào",
+   "m": "to sleep",
+   "level": 1,
+   "s": [
+    "我十一点睡觉。",
+    "Wǒ shíyī diǎn shuìjiào.",
+    "I go to bed at eleven."
+   ]
+  },
+  {
+   "id": "hsk1:说话",
+   "w": "说话",
+   "r": "shuōhuà",
+   "m": "to talk",
+   "level": 1,
+   "s": [
+    "请小声说话。",
+    "Qǐng xiǎo shēng shuōhuà.",
+    "Please talk quietly."
+   ]
+  },
+  {
+   "id": "hsk1:岁",
+   "w": "岁",
+   "r": "suì",
+   "m": "measure word for age",
+   "level": 1,
+   "s": [
+    "你几岁了？",
+    "Nǐ jǐ suì le?",
+    "How old are you? (to a child)"
+   ]
+  },
+  {
+   "id": "hsk1:他",
+   "w": "他",
+   "r": "tā",
+   "m": "he, him",
+   "level": 1,
+   "s": [
+    "他是我哥哥。",
+    "Tā shì wǒ gēge.",
+    "He's my older brother."
+   ]
+  },
+  {
+   "id": "hsk1:她",
+   "w": "她",
+   "r": "tā",
+   "m": "she",
+   "level": 1,
+   "s": [
+    "她是我们的老师。",
+    "Tā shì wǒmen de lǎoshī.",
+    "She's our teacher."
+   ]
+  },
+  {
+   "id": "hsk1:他们",
+   "w": "他们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1,
+   "s": [
+    "他们都来了。",
+    "Tāmen dōu lái le.",
+    "They've all arrived."
+   ]
+  },
+  {
+   "id": "hsk1:它们",
+   "w": "它们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1,
+   "s": [
+    "小猫饿了，它们要吃饭。",
+    "Xiǎo māo è le, tāmen yào chī fàn.",
+    "The kittens are hungry, they want food."
+   ]
+  },
+  {
+   "id": "hsk1:她们",
+   "w": "她们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1,
+   "s": [
+    "她们是姐妹。",
+    "Tāmen shì jiěmèi.",
+    "They're sisters."
+   ]
+  },
+  {
+   "id": "hsk1:太",
+   "w": "太",
+   "r": "tài",
+   "m": "too, extremely",
+   "level": 1,
+   "s": [
+    "太好了！",
+    "Tài hǎo le!",
+    "Great!"
+   ]
+  },
+  {
+   "id": "hsk1:天",
+   "w": "天",
+   "r": "tiān",
+   "m": "day; measure word for days",
+   "level": 1,
+   "s": [
+    "我在北京玩了三天。",
+    "Wǒ zài Běijīng wán le sān tiān.",
+    "I spent three days in Beijing."
+   ]
+  },
+  {
+   "id": "hsk1:听",
+   "w": "听",
+   "r": "tīng",
+   "m": "to listen",
+   "level": 1,
+   "s": [
+    "我在听音乐。",
+    "Wǒ zài tīng yīnyuè.",
+    "I'm listening to music."
+   ]
+  },
+  {
+   "id": "hsk1:听见",
+   "w": "听见",
+   "r": "tīngjiàn",
+   "m": "to hear",
+   "level": 1,
+   "s": [
+    "你听见了吗？",
+    "Nǐ tīngjiàn le ma?",
+    "Did you hear that?"
+   ]
+  },
+  {
+   "id": "hsk1:玩",
+   "w": "玩",
+   "r": "wán",
+   "m": "to play",
+   "level": 1,
+   "s": [
+    "周末你去哪儿玩？",
+    "Zhōumò nǐ qù nǎr wán?",
+    "Where are you going this weekend?"
+   ]
+  },
+  {
+   "id": "hsk1:晚",
+   "w": "晚",
+   "r": "wǎn",
+   "m": "late",
+   "level": 1,
+   "s": [
+    "太晚了，我回家了。",
+    "Tài wǎn le, wǒ huí jiā le.",
+    "It's late, I'm heading home."
+   ]
+  },
+  {
+   "id": "hsk1:晚上",
+   "w": "晚上",
+   "r": "wǎnshang",
+   "m": "evening",
+   "level": 1,
+   "s": [
+    "晚上一起吃饭吧。",
+    "Wǎnshang yìqǐ chī fàn ba.",
+    "Let's have dinner together tonight."
+   ]
+  },
+  {
+   "id": "hsk1:问",
+   "w": "问",
+   "r": "wèn",
+   "m": "to ask",
+   "level": 1,
+   "s": [
+    "你问他吧。",
+    "Nǐ wèn tā ba.",
+    "Ask him."
+   ]
+  },
+  {
+   "id": "hsk1:问题",
+   "w": "问题",
+   "r": "wèntí",
+   "m": "question",
+   "level": 1,
+   "s": [
+    "没问题！",
+    "Méi wèntí!",
+    "No problem!"
+   ]
+  },
+  {
+   "id": "hsk1:我们",
+   "w": "我们",
+   "r": "wǒmen",
+   "m": "we",
+   "level": 1,
+   "s": [
+    "我们走路去吧。",
+    "Wǒmen zǒulù qù ba.",
+    "Let's walk there."
+   ]
+  },
+  {
+   "id": "hsk1:五",
+   "w": "五",
+   "r": "wǔ",
+   "m": "five",
+   "level": 1,
+   "s": [
+    "五号门在哪儿？",
+    "Wǔ hào mén zài nǎr?",
+    "Where's gate five?"
+   ]
+  },
+  {
+   "id": "hsk1:午饭",
+   "w": "午饭",
+   "r": "wǔfàn",
+   "m": "lunch",
+   "level": 1,
+   "s": [
+    "午饭吃了吗？",
+    "Wǔfàn chī le ma?",
+    "Have you had lunch?"
+   ]
+  },
+  {
+   "id": "hsk1:喜欢",
+   "w": "喜欢",
+   "r": "xǐhuan",
+   "m": "to like",
+   "level": 1,
+   "s": [
+    "你喜欢吃什么？",
+    "Nǐ xǐhuan chī shénme?",
+    "What do you like to eat?"
+   ]
+  },
+  {
+   "id": "hsk1:下",
+   "w": "下",
+   "r": "xià",
+   "m": "down, below",
+   "level": 1,
+   "s": [
+    "我在楼下。",
+    "Wǒ zài lóu xià.",
+    "I'm downstairs."
+   ]
+  },
+  {
+   "id": "hsk1:下课",
+   "w": "下课",
+   "r": "xiàkè",
+   "m": "to finish class",
+   "level": 1,
+   "s": [
+    "下课了！",
+    "Xiàkè le!",
+    "Class is over!"
+   ]
+  },
+  {
+   "id": "hsk1:先生",
+   "w": "先生",
+   "r": "xiānsheng",
+   "m": "Mr., husband",
+   "level": 1,
+   "s": [
+    "王先生在吗？",
+    "Wáng xiānsheng zài ma?",
+    "Is Mr. Wang in?"
+   ]
+  },
+  {
+   "id": "hsk1:想",
+   "w": "想",
+   "r": "xiǎng",
+   "m": "to think; to want",
+   "level": 1,
+   "s": [
+    "我想去洗手间。",
+    "Wǒ xiǎng qù xǐshǒujiān.",
+    "I need to use the restroom."
+   ]
+  },
+  {
+   "id": "hsk1:小",
+   "w": "小",
+   "r": "xiǎo",
+   "m": "small",
+   "level": 1,
+   "s": [
+    "有小号的吗？",
+    "Yǒu xiǎo hào de ma?",
+    "Do you have it in a small?"
+   ]
+  },
+  {
+   "id": "hsk1:小朋友",
+   "w": "小朋友",
+   "r": "xiǎopéngyǒu",
+   "m": "little friend, child",
+   "level": 1,
+   "s": [
+    "小朋友，你叫什么名字？",
+    "Xiǎopéngyǒu, nǐ jiào shénme míngzi?",
+    "Hi there, what's your name? (to a child)"
+   ]
+  },
+  {
+   "id": "hsk1:小时",
+   "w": "小时",
+   "r": "xiǎoshí",
+   "m": "hour",
+   "level": 1,
+   "s": [
+    "坐火车要两个小时。",
+    "Zuò huǒchē yào liǎng gè xiǎoshí.",
+    "The train takes two hours."
+   ]
+  },
+  {
+   "id": "hsk1:小学",
+   "w": "小学",
+   "r": "xiǎoxué",
+   "m": "primary school",
+   "level": 1,
+   "s": [
+    "我女儿上小学。",
+    "Wǒ nǚ'ér shàng xiǎoxué.",
+    "My daughter is in primary school."
+   ]
+  },
+  {
+   "id": "hsk1:小学生",
+   "w": "小学生",
+   "r": "xiǎoxuéshēng",
+   "m": "primary school student",
+   "level": 1,
+   "s": [
+    "他是小学生。",
+    "Tā shì xiǎoxuéshēng.",
+    "He's in primary school."
+   ]
+  },
+  {
+   "id": "hsk1:写",
+   "w": "写",
+   "r": "xiě",
+   "m": "to write",
+   "level": 1,
+   "s": [
+    "请写在这里。",
+    "Qǐng xiě zài zhèlǐ.",
+    "Please write it here."
+   ]
+  },
+  {
+   "id": "hsk1:谢谢",
+   "w": "谢谢",
+   "r": "xièxie",
+   "m": "to thank",
+   "level": 1,
+   "s": [
+    "谢谢你的帮助。",
+    "Xièxie nǐ de bāngzhù.",
+    "Thanks for your help."
+   ]
+  },
+  {
+   "id": "hsk1:星期",
+   "w": "星期",
+   "r": "xīngqī",
+   "m": "week",
+   "level": 1,
+   "s": [
+    "我一个星期上五天班。",
+    "Wǒ yí gè xīngqī shàng wǔ tiān bān.",
+    "I work five days a week."
+   ]
+  },
+  {
+   "id": "hsk1:星期天",
+   "w": "星期天",
+   "r": "xīngqītiān",
+   "m": "Sunday",
+   "level": 1,
+   "s": [
+    "星期天你有空吗？",
+    "Xīngqītiān nǐ yǒu kòng ma?",
+    "Are you free on Sunday?"
+   ]
+  },
+  {
+   "id": "hsk1:休息",
+   "w": "休息",
+   "r": "xiūxi",
+   "m": "to rest",
+   "level": 1,
+   "s": [
+    "我们休息一下吧。",
+    "Wǒmen xiūxi yíxià ba.",
+    "Let's take a break."
+   ]
+  },
+  {
+   "id": "hsk1:学习",
+   "w": "学习",
+   "r": "xuéxí",
+   "m": "to study",
+   "level": 1,
+   "s": [
+    "我每天学习一个小时。",
+    "Wǒ měi tiān xuéxí yí gè xiǎoshí.",
+    "I study for an hour every day."
+   ]
+  },
+  {
+   "id": "hsk1:学校",
+   "w": "学校",
+   "r": "xuéxiào",
+   "m": "school",
+   "level": 1,
+   "s": [
+    "学校离我家很近。",
+    "Xuéxiào lí wǒ jiā hěn jìn.",
+    "The school is close to my home."
+   ]
+  },
+  {
+   "id": "hsk1:雪",
+   "w": "雪",
+   "r": "xuě",
+   "m": "snow",
+   "level": 1,
+   "s": [
+    "外边在下雪。",
+    "Wàibian zài xià xuě.",
+    "It's snowing outside."
+   ]
+  },
+  {
+   "id": "hsk1:一",
+   "w": "一",
+   "r": "yī",
+   "m": "one",
+   "level": 1,
+   "s": [
+    "我要一个。",
+    "Wǒ yào yí gè.",
+    "I'll take one."
+   ]
+  },
+  {
+   "id": "hsk1:衣服",
+   "w": "衣服",
+   "r": "yīfu",
+   "m": "clothes",
+   "level": 1,
+   "s": [
+    "我去洗衣服。",
+    "Wǒ qù xǐ yīfu.",
+    "I'm going to do the laundry."
+   ]
+  },
+  {
+   "id": "hsk1:医院",
+   "w": "医院",
+   "r": "yīyuàn",
+   "m": "hospital",
+   "level": 1,
+   "s": [
+    "医院在哪儿？",
+    "Yīyuàn zài nǎr?",
+    "Where's the hospital?"
+   ]
+  },
+  {
+   "id": "hsk1:一半",
+   "w": "一半",
+   "r": "yíbàn",
+   "m": "half",
+   "level": 1,
+   "s": [
+    "我吃了一半。",
+    "Wǒ chī le yíbàn.",
+    "I ate half."
+   ]
+  },
+  {
+   "id": "hsk1:一下",
+   "w": "一下",
+   "r": "yíxià",
+   "m": "once, a little",
+   "level": 1,
+   "s": [
+    "请看一下。",
+    "Qǐng kàn yíxià.",
+    "Please take a look."
+   ]
+  },
+  {
+   "id": "hsk1:一点儿",
+   "w": "一点儿",
+   "r": "yìdiǎnr",
+   "m": "number-classifier a little",
+   "level": 1,
+   "s": [
+    "请说慢一点儿。",
+    "Qǐng shuō màn yìdiǎnr.",
+    "Please speak a little slower."
+   ]
+  },
+  {
+   "id": "hsk1:一些",
+   "w": "一些",
+   "r": "yìxiē",
+   "m": "number-classifier some, a few",
+   "level": 1,
+   "s": [
+    "我买了一些水果。",
+    "Wǒ mǎi le yìxiē shuǐguǒ.",
+    "I bought some fruit."
+   ]
+  },
+  {
+   "id": "hsk1:有",
+   "w": "有",
+   "r": "yǒu",
+   "m": "to have, to exist",
+   "level": 1,
+   "s": [
+    "有Wi-Fi吗？",
+    "Yǒu Wi-Fi ma?",
+    "Is there Wi-Fi?"
+   ]
+  },
+  {
+   "id": "hsk1:有些",
+   "w": "有些",
+   "r": "yǒuxiē",
+   "m": "some, some of",
+   "level": 1,
+   "s": [
+    "有些人不吃肉。",
+    "Yǒuxiē rén bù chī ròu.",
+    "Some people don't eat meat."
+   ]
+  },
+  {
+   "id": "hsk1:雨",
+   "w": "雨",
+   "r": "yǔ",
+   "m": "rain",
+   "level": 1,
+   "s": [
+    "雨很大，带伞吧。",
+    "Yǔ hěn dà, dài sǎn ba.",
+    "It's pouring, take an umbrella."
+   ]
+  },
+  {
+   "id": "hsk1:元",
+   "w": "元",
+   "r": "yuán",
+   "m": "yuan",
+   "level": 1,
+   "s": [
+    "门票一百元。",
+    "Ménpiào yìbǎi yuán.",
+    "Tickets are 100 yuan."
+   ]
+  },
+  {
+   "id": "hsk1:月",
+   "w": "月",
+   "r": "yuè",
+   "m": "month; moon",
+   "level": 1,
+   "s": [
+    "我下个月去上海。",
+    "Wǒ xià gè yuè qù Shànghǎi.",
+    "I'm going to Shanghai next month."
+   ]
+  },
+  {
+   "id": "hsk1:早",
+   "w": "早",
+   "r": "zǎo",
+   "m": "early",
+   "level": 1,
+   "s": [
+    "你来得真早！",
+    "Nǐ lái de zhēn zǎo!",
+    "You're here early!"
+   ]
+  },
+  {
+   "id": "hsk1:早饭",
+   "w": "早饭",
+   "r": "zǎofàn",
+   "m": "breakfast",
+   "level": 1,
+   "s": [
+    "你吃早饭了吗？",
+    "Nǐ chī zǎofàn le ma?",
+    "Have you had breakfast?"
+   ]
+  },
+  {
+   "id": "hsk1:早上",
+   "w": "早上",
+   "r": "zǎoshang",
+   "m": "morning",
+   "level": 1,
+   "s": [
+    "早上好！",
+    "Zǎoshang hǎo!",
+    "Good morning!"
+   ]
+  },
+  {
+   "id": "hsk1:怎么",
+   "w": "怎么",
+   "r": "zěnme",
+   "m": "how",
+   "level": 1,
+   "s": [
+    "去机场怎么走？",
+    "Qù jīchǎng zěnme zǒu?",
+    "How do I get to the airport?"
+   ]
+  },
+  {
+   "id": "hsk1:怎么样",
+   "w": "怎么样",
+   "r": "zěnmeyàng",
+   "m": "how about, what do you think",
+   "level": 1,
+   "s": [
+    "这个怎么样？",
+    "Zhège zěnmeyàng?",
+    "How about this one?"
+   ]
+  },
+  {
+   "id": "hsk1:这",
+   "w": "这",
+   "r": "zhè",
+   "m": "this",
+   "level": 1,
+   "s": [
+    "这是我的票。",
+    "Zhè shì wǒ de piào.",
+    "This is my ticket."
+   ]
+  },
+  {
+   "id": "hsk1:这边",
+   "w": "这边",
+   "r": "zhèbiān",
+   "m": "here",
+   "level": 1,
+   "s": [
+    "请这边坐。",
+    "Qǐng zhèbiān zuò.",
+    "Please sit over here."
+   ]
+  },
+  {
+   "id": "hsk1:这个",
+   "w": "这个",
+   "r": "zhège",
+   "m": "this one",
+   "level": 1,
+   "s": [
+    "这个多少钱？",
+    "Zhège duōshao qián?",
+    "How much is this?"
+   ]
+  },
+  {
+   "id": "hsk1:这里",
+   "w": "这里",
+   "r": "zhèlǐ",
+   "m": "here",
+   "level": 1,
+   "s": [
+    "这里可以拍照吗？",
+    "Zhèlǐ kěyǐ pāi zhào ma?",
+    "Can I take photos here?"
+   ]
+  },
+  {
+   "id": "hsk1:这些",
+   "w": "这些",
+   "r": "zhèxiē",
+   "m": "these",
+   "level": 1,
+   "s": [
+    "这些都是你的吗？",
+    "Zhèxiē dōu shì nǐ de ma?",
+    "Are these all yours?"
+   ]
+  },
+  {
+   "id": "hsk1:只",
+   "w": "只",
+   "r": "zhī",
+   "m": "measure word for animals",
+   "level": 1,
+   "s": [
+    "我有一只狗。",
+    "Wǒ yǒu yì zhī gǒu.",
+    "I have a dog."
+   ]
+  },
+  {
+   "id": "hsk1:知道",
+   "w": "知道",
+   "r": "zhīdào",
+   "m": "to know",
+   "level": 1,
+   "s": [
+    "我不知道。",
+    "Wǒ bù zhīdào.",
+    "I don't know."
+   ]
+  },
+  {
+   "id": "hsk1:中国",
+   "w": "中国",
+   "r": "Zhōngguó",
+   "m": "China",
+   "level": 1,
+   "s": [
+    "我想去中国旅游。",
+    "Wǒ xiǎng qù Zhōngguó lǚyóu.",
+    "I want to travel to China."
+   ]
+  },
+  {
+   "id": "hsk1:中午",
+   "w": "中午",
+   "r": "zhōngwǔ",
+   "m": "noon",
+   "level": 1,
+   "s": [
+    "中午我在公司吃饭。",
+    "Zhōngwǔ wǒ zài gōngsī chī fàn.",
+    "I eat lunch at the office."
+   ]
+  },
+  {
+   "id": "hsk1:中学",
+   "w": "中学",
+   "r": "zhōngxué",
+   "m": "middle school",
+   "level": 1,
+   "s": [
+    "他在中学教书。",
+    "Tā zài zhōngxué jiāoshū.",
+    "He teaches at a middle school."
+   ]
+  },
+  {
+   "id": "hsk1:字",
+   "w": "字",
+   "r": "zì",
+   "m": "character, script",
+   "level": 1,
+   "s": [
+    "这个字怎么写？",
+    "Zhège zì zěnme xiě?",
+    "How do you write this character?"
+   ]
+  },
+  {
+   "id": "hsk1:昨天",
+   "w": "昨天",
+   "r": "zuótiān",
+   "m": "yesterday",
+   "level": 1,
+   "s": [
+    "昨天下雨了。",
+    "Zuótiān xià yǔ le.",
+    "It rained yesterday."
+   ]
+  },
+  {
+   "id": "hsk1:做",
+   "w": "做",
+   "r": "zuò",
+   "m": "to do, to make",
+   "level": 1,
+   "s": [
+    "你在做什么？",
+    "Nǐ zài zuò shénme?",
+    "What are you doing?"
+   ]
+  },
+  {
+   "id": "hsk1:做饭",
+   "w": "做饭",
+   "r": "zuò fàn",
+   "m": "to cook",
+   "level": 1,
+   "s": [
+    "今天我做饭。",
+    "Jīntiān wǒ zuò fàn.",
+    "I'm cooking today."
+   ]
+  }
+ ]
+}

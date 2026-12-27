@@ -1,0 +1,3506 @@
+{
+ "source": "HSK 3.0 levels 1-2",
+ "count": 500,
+ "words": [
+  {
+   "id": "hsk1:爱",
+   "w": "爱",
+   "r": "ài",
+   "m": "to love",
+   "level": 1
+  },
+  {
+   "id": "hsk1:八",
+   "w": "八",
+   "r": "bā",
+   "m": "eight",
+   "level": 1
+  },
+  {
+   "id": "hsk1:爸爸",
+   "w": "爸爸",
+   "r": "bàba",
+   "m": "dad",
+   "level": 1
+  },
+  {
+   "id": "hsk1:吧",
+   "w": "吧",
+   "r": "ba",
+   "m": "particle indicating suggestion",
+   "level": 1
+  },
+  {
+   "id": "hsk1:白天",
+   "w": "白天",
+   "r": "báitiān",
+   "m": "daytime",
+   "level": 1
+  },
+  {
+   "id": "hsk1:百",
+   "w": "百",
+   "r": "bǎi",
+   "m": "hundred",
+   "level": 1
+  },
+  {
+   "id": "hsk1:半",
+   "w": "半",
+   "r": "bàn",
+   "m": "half",
+   "level": 1
+  },
+  {
+   "id": "hsk1:包子",
+   "w": "包子",
+   "r": "bāozi",
+   "m": "steamed stuffed bun",
+   "level": 1
+  },
+  {
+   "id": "hsk1:杯子",
+   "w": "杯子",
+   "r": "bēizi",
+   "m": "cup, glass",
+   "level": 1
+  },
+  {
+   "id": "hsk1:本",
+   "w": "本",
+   "r": "běn",
+   "m": "measure word for books",
+   "level": 1
+  },
+  {
+   "id": "hsk1:边",
+   "w": "边",
+   "r": "biān",
+   "m": "side",
+   "level": 1
+  },
+  {
+   "id": "hsk1:病",
+   "w": "病",
+   "r": "bìng",
+   "m": "illness, disease; to be ill",
+   "level": 1
+  },
+  {
+   "id": "hsk1:不",
+   "w": "不",
+   "r": "bù",
+   "m": "not, no",
+   "level": 1
+  },
+  {
+   "id": "hsk1:不客气",
+   "w": "不客气",
+   "r": "bú kèqi",
+   "m": "you're welcome",
+   "level": 1
+  },
+  {
+   "id": "hsk1:不要",
+   "w": "不要",
+   "r": "búyào",
+   "m": "don't, not want",
+   "level": 1
+  },
+  {
+   "id": "hsk1:菜",
+   "w": "菜",
+   "r": "cài",
+   "m": "vegetable, dish",
+   "level": 1
+  },
+  {
+   "id": "hsk1:茶",
+   "w": "茶",
+   "r": "chá",
+   "m": "tea",
+   "level": 1
+  },
+  {
+   "id": "hsk1:唱",
+   "w": "唱",
+   "r": "chàng",
+   "m": "to sing",
+   "level": 1
+  },
+  {
+   "id": "hsk1:超市",
+   "w": "超市",
+   "r": "chāoshì",
+   "m": "supermarket",
+   "level": 1
+  },
+  {
+   "id": "hsk1:车",
+   "w": "车",
+   "r": "chē",
+   "m": "vehicle, car",
+   "level": 1
+  },
+  {
+   "id": "hsk1:吃",
+   "w": "吃",
+   "r": "chī",
+   "m": "to eat",
+   "level": 1
+  },
+  {
+   "id": "hsk1:出租车",
+   "w": "出租车",
+   "r": "chūzūchē",
+   "m": "taxi",
+   "level": 1
+  },
+  {
+   "id": "hsk1:穿",
+   "w": "穿",
+   "r": "chuān",
+   "m": "to wear",
+   "level": 1
+  },
+  {
+   "id": "hsk1:打电话",
+   "w": "打电话",
+   "r": "dǎ diànhuà",
+   "m": "to make a phone call",
+   "level": 1
+  },
+  {
+   "id": "hsk1:大",
+   "w": "大",
+   "r": "dà",
+   "m": "big",
+   "level": 1
+  },
+  {
+   "id": "hsk1:大家",
+   "w": "大家",
+   "r": "dàjiā",
+   "m": "everyone",
+   "level": 1
+  },
+  {
+   "id": "hsk1:大学",
+   "w": "大学",
+   "r": "dàxué",
+   "m": "university",
+   "level": 1
+  },
+  {
+   "id": "hsk1:大学生",
+   "w": "大学生",
+   "r": "dàxuéshēng",
+   "m": "university student",
+   "level": 1
+  },
+  {
+   "id": "hsk1:到",
+   "w": "到",
+   "r": "dào",
+   "m": "to arrive",
+   "level": 1
+  },
+  {
+   "id": "hsk1:的",
+   "w": "的",
+   "r": "de",
+   "m": "possessive or modifying particle",
+   "level": 1
+  },
+  {
+   "id": "hsk1:第",
+   "w": "第",
+   "r": "dì",
+   "m": "prefix for ordinal numbers",
+   "level": 1
+  },
+  {
+   "id": "hsk1:弟弟",
+   "w": "弟弟",
+   "r": "dìdi",
+   "m": "younger brother",
+   "level": 1
+  },
+  {
+   "id": "hsk1:点",
+   "w": "点",
+   "r": "diǎn",
+   "m": "measure word for small round things",
+   "level": 1
+  },
+  {
+   "id": "hsk1:店",
+   "w": "店",
+   "r": "diàn",
+   "m": "shop, store",
+   "level": 1
+  },
+  {
+   "id": "hsk1:电话",
+   "w": "电话",
+   "r": "diànhuà",
+   "m": "telephone, phone call",
+   "level": 1
+  },
+  {
+   "id": "hsk1:电脑",
+   "w": "电脑",
+   "r": "diànnǎo",
+   "m": "computer",
+   "level": 1
+  },
+  {
+   "id": "hsk1:电视",
+   "w": "电视",
+   "r": "diànshì",
+   "m": "television",
+   "level": 1
+  },
+  {
+   "id": "hsk1:电影",
+   "w": "电影",
+   "r": "diànyǐng",
+   "m": "movie, film",
+   "level": 1
+  },
+  {
+   "id": "hsk1:电影院",
+   "w": "电影院",
+   "r": "diànyǐngyuàn",
+   "m": "cinema",
+   "level": 1
+  },
+  {
+   "id": "hsk1:东西",
+   "w": "东西",
+   "r": "dōngxi",
+   "m": "thing, object",
+   "level": 1
+  },
+  {
+   "id": "hsk1:都",
+   "w": "都",
+   "r": "dōu",
+   "m": "all, both",
+   "level": 1
+  },
+  {
+   "id": "hsk1:读",
+   "w": "读",
+   "r": "dú",
+   "m": "to read",
+   "level": 1
+  },
+  {
+   "id": "hsk1:读书",
+   "w": "读书",
+   "r": "dúshū",
+   "m": "to read a book",
+   "level": 1
+  },
+  {
+   "id": "hsk1:对",
+   "w": "对",
+   "r": "duì",
+   "m": "correct, right",
+   "level": 1
+  },
+  {
+   "id": "hsk1:对不起",
+   "w": "对不起",
+   "r": "duìbuqǐ",
+   "m": "sorry",
+   "level": 1
+  },
+  {
+   "id": "hsk1:多",
+   "w": "多",
+   "r": "duō",
+   "m": "many, much",
+   "level": 1
+  },
+  {
+   "id": "hsk1:多少",
+   "w": "多少",
+   "r": "duōshao",
+   "m": "how many, how much",
+   "level": 1
+  },
+  {
+   "id": "hsk1:儿子",
+   "w": "儿子",
+   "r": "érzi",
+   "m": "son",
+   "level": 1
+  },
+  {
+   "id": "hsk1:二",
+   "w": "二",
+   "r": "èr",
+   "m": "two",
+   "level": 1
+  },
+  {
+   "id": "hsk1:饭",
+   "w": "饭",
+   "r": "fàn",
+   "m": "cooked rice, meal",
+   "level": 1
+  },
+  {
+   "id": "hsk1:饭店",
+   "w": "饭店",
+   "r": "fàndiàn",
+   "m": "restaurant",
+   "level": 1
+  },
+  {
+   "id": "hsk1:房间",
+   "w": "房间",
+   "r": "fángjiān",
+   "m": "room",
+   "level": 1
+  },
+  {
+   "id": "hsk1:非常",
+   "w": "非常",
+   "r": "fēicháng",
+   "m": "very, extremely",
+   "level": 1
+  },
+  {
+   "id": "hsk1:飞机",
+   "w": "飞机",
+   "r": "fēijī",
+   "m": "airplane",
+   "level": 1
+  },
+  {
+   "id": "hsk1:分",
+   "w": "分",
+   "r": "fēn",
+   "m": "minute",
+   "level": 1
+  },
+  {
+   "id": "hsk1:分钟",
+   "w": "分钟",
+   "r": "fēnzhōng",
+   "m": "minute",
+   "level": 1
+  },
+  {
+   "id": "hsk1:高兴",
+   "w": "高兴",
+   "r": "gāoxìng",
+   "m": "happy, glad",
+   "level": 1
+  },
+  {
+   "id": "hsk1:歌",
+   "w": "歌",
+   "r": "gē",
+   "m": "song",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哥哥",
+   "w": "哥哥",
+   "r": "gēge",
+   "m": "older brother",
+   "level": 1
+  },
+  {
+   "id": "hsk1:个",
+   "w": "个",
+   "r": "gè",
+   "m": "measure word for general objects",
+   "level": 1
+  },
+  {
+   "id": "hsk1:给",
+   "w": "给",
+   "r": "gěi",
+   "m": "to give",
+   "level": 1
+  },
+  {
+   "id": "hsk1:公司",
+   "w": "公司",
+   "r": "gōngsī",
+   "m": "company",
+   "level": 1
+  },
+  {
+   "id": "hsk1:工作",
+   "w": "工作",
+   "r": "gōngzuò",
+   "m": "work",
+   "level": 1
+  },
+  {
+   "id": "hsk1:狗",
+   "w": "狗",
+   "r": "gǒu",
+   "m": "dog",
+   "level": 1
+  },
+  {
+   "id": "hsk1:贵",
+   "w": "贵",
+   "r": "guì",
+   "m": "expensive",
+   "level": 1
+  },
+  {
+   "id": "hsk1:国",
+   "w": "国",
+   "r": "guó",
+   "m": "country",
+   "level": 1
+  },
+  {
+   "id": "hsk1:还",
+   "w": "还",
+   "r": "hái",
+   "m": "still, also; quite",
+   "level": 1
+  },
+  {
+   "id": "hsk1:孩子",
+   "w": "孩子",
+   "r": "háizi",
+   "m": "child",
+   "level": 1
+  },
+  {
+   "id": "hsk1:汉语",
+   "w": "汉语",
+   "r": "Hànyǔ",
+   "m": "Chinese language",
+   "level": 1
+  },
+  {
+   "id": "hsk1:汉字",
+   "w": "汉字",
+   "r": "Hànzì",
+   "m": "Chinese character",
+   "level": 1
+  },
+  {
+   "id": "hsk1:好",
+   "w": "好",
+   "r": "hǎo",
+   "m": "good; (well); (to be fond of)",
+   "level": 1
+  },
+  {
+   "id": "hsk1:好吃",
+   "w": "好吃",
+   "r": "hǎochī",
+   "m": "delicious, tasty",
+   "level": 1
+  },
+  {
+   "id": "hsk1:好看",
+   "w": "好看",
+   "r": "hǎokàn",
+   "m": "good-looking",
+   "level": 1
+  },
+  {
+   "id": "hsk1:好听",
+   "w": "好听",
+   "r": "hǎotīng",
+   "m": "pleasant to listen to",
+   "level": 1
+  },
+  {
+   "id": "hsk1:好玩儿",
+   "w": "好玩儿",
+   "r": "hǎowánr",
+   "m": "fun, amusing",
+   "level": 1
+  },
+  {
+   "id": "hsk1:号",
+   "w": "号",
+   "r": "hào",
+   "m": "number",
+   "level": 1
+  },
+  {
+   "id": "hsk1:喝",
+   "w": "喝",
+   "r": "hē",
+   "m": "to drink",
+   "level": 1
+  },
+  {
+   "id": "hsk1:和",
+   "w": "和",
+   "r": "hé",
+   "m": "and, with",
+   "level": 1
+  },
+  {
+   "id": "hsk1:很",
+   "w": "很",
+   "r": "hěn",
+   "m": "very",
+   "level": 1
+  },
+  {
+   "id": "hsk1:后",
+   "w": "后",
+   "r": "hòu",
+   "m": "behind, later",
+   "level": 1
+  },
+  {
+   "id": "hsk1:回",
+   "w": "回",
+   "r": "huí",
+   "m": "to return",
+   "level": 1
+  },
+  {
+   "id": "hsk1:会",
+   "w": "会",
+   "r": "huì",
+   "m": "can, to be able to",
+   "level": 1
+  },
+  {
+   "id": "hsk1:火车",
+   "w": "火车",
+   "r": "huǒchē",
+   "m": "train",
+   "level": 1
+  },
+  {
+   "id": "hsk1:鸡蛋",
+   "w": "鸡蛋",
+   "r": "jīdàn",
+   "m": "egg",
+   "level": 1
+  },
+  {
+   "id": "hsk1:几",
+   "w": "几",
+   "r": "jǐ",
+   "m": "how many, a few number",
+   "level": 1
+  },
+  {
+   "id": "hsk1:家",
+   "w": "家",
+   "r": "jiā",
+   "m": "home, family",
+   "level": 1
+  },
+  {
+   "id": "hsk1:家人",
+   "w": "家人",
+   "r": "jiārén",
+   "m": "family member",
+   "level": 1
+  },
+  {
+   "id": "hsk1:见",
+   "w": "见",
+   "r": "jiàn",
+   "m": "to see",
+   "level": 1
+  },
+  {
+   "id": "hsk1:件",
+   "w": "件",
+   "r": "jiàn",
+   "m": "measure word for items",
+   "level": 1
+  },
+  {
+   "id": "hsk1:饺子",
+   "w": "饺子",
+   "r": "jiǎozi",
+   "m": "dumpling",
+   "level": 1
+  },
+  {
+   "id": "hsk1:叫",
+   "w": "叫",
+   "r": "jiào",
+   "m": "to be called, to call",
+   "level": 1
+  },
+  {
+   "id": "hsk1:姐姐",
+   "w": "姐姐",
+   "r": "jiějie",
+   "m": "older sister",
+   "level": 1
+  },
+  {
+   "id": "hsk1:今年",
+   "w": "今年",
+   "r": "jīnnián",
+   "m": "this year",
+   "level": 1
+  },
+  {
+   "id": "hsk1:今天",
+   "w": "今天",
+   "r": "jīntiān",
+   "m": "today",
+   "level": 1
+  },
+  {
+   "id": "hsk1:九",
+   "w": "九",
+   "r": "jiǔ",
+   "m": "nine",
+   "level": 1
+  },
+  {
+   "id": "hsk1:觉得",
+   "w": "觉得",
+   "r": "juéde",
+   "m": "to feel, to think",
+   "level": 1
+  },
+  {
+   "id": "hsk1:开",
+   "w": "开",
+   "r": "kāi",
+   "m": "to open",
+   "level": 1
+  },
+  {
+   "id": "hsk1:开车",
+   "w": "开车",
+   "r": "kāichē",
+   "m": "to drive",
+   "level": 1
+  },
+  {
+   "id": "hsk1:看",
+   "w": "看",
+   "r": "kàn",
+   "m": "to see, to look",
+   "level": 1
+  },
+  {
+   "id": "hsk1:看病",
+   "w": "看病",
+   "r": "kànbìng",
+   "m": "to see a doctor",
+   "level": 1
+  },
+  {
+   "id": "hsk1:看见",
+   "w": "看见",
+   "r": "kànjiàn",
+   "m": "to see",
+   "level": 1
+  },
+  {
+   "id": "hsk1:可以",
+   "w": "可以",
+   "r": "kěyǐ",
+   "m": "can, may; okay, fine",
+   "level": 1
+  },
+  {
+   "id": "hsk1:课",
+   "w": "课",
+   "r": "kè",
+   "m": "class, lesson",
+   "level": 1
+  },
+  {
+   "id": "hsk1:口",
+   "w": "口",
+   "r": "kǒu",
+   "m": "mouth",
+   "level": 1
+  },
+  {
+   "id": "hsk1:块",
+   "w": "块",
+   "r": "kuài",
+   "m": "measure word for pieces",
+   "level": 1
+  },
+  {
+   "id": "hsk1:来",
+   "w": "来",
+   "r": "lái",
+   "m": "to come",
+   "level": 1
+  },
+  {
+   "id": "hsk1:老师",
+   "w": "老师",
+   "r": "lǎoshī",
+   "m": "teacher",
+   "level": 1
+  },
+  {
+   "id": "hsk1:了",
+   "w": "了",
+   "r": "le",
+   "m": "completed-action particle",
+   "level": 1
+  },
+  {
+   "id": "hsk1:冷",
+   "w": "冷",
+   "r": "lěng",
+   "m": "cold",
+   "level": 1
+  },
+  {
+   "id": "hsk1:里",
+   "w": "里",
+   "r": "lǐ",
+   "m": "inside, in, mile",
+   "level": 1
+  },
+  {
+   "id": "hsk1:两",
+   "w": "两",
+   "r": "liǎng",
+   "m": "two",
+   "level": 1
+  },
+  {
+   "id": "hsk1:零",
+   "w": "零",
+   "r": "líng",
+   "m": "zero",
+   "level": 1
+  },
+  {
+   "id": "hsk1:六",
+   "w": "六",
+   "r": "liù",
+   "m": "six",
+   "level": 1
+  },
+  {
+   "id": "hsk1:妈妈",
+   "w": "妈妈",
+   "r": "māma",
+   "m": "mom",
+   "level": 1
+  },
+  {
+   "id": "hsk1:吗",
+   "w": "吗",
+   "r": "ma",
+   "m": "question particle",
+   "level": 1
+  },
+  {
+   "id": "hsk1:买",
+   "w": "买",
+   "r": "mǎi",
+   "m": "to buy",
+   "level": 1
+  },
+  {
+   "id": "hsk1:卖",
+   "w": "卖",
+   "r": "mài",
+   "m": "to sell",
+   "level": 1
+  },
+  {
+   "id": "hsk1:忙",
+   "w": "忙",
+   "r": "máng",
+   "m": "busy",
+   "level": 1
+  },
+  {
+   "id": "hsk1:猫",
+   "w": "猫",
+   "r": "māo",
+   "m": "cat",
+   "level": 1
+  },
+  {
+   "id": "hsk1:没关系",
+   "w": "没关系",
+   "r": "méi guānxi",
+   "m": "never mind, it's okay",
+   "level": 1
+  },
+  {
+   "id": "hsk1:没事",
+   "w": "没事",
+   "r": "méishì",
+   "m": "to have nothing to do",
+   "level": 1
+  },
+  {
+   "id": "hsk1:没有",
+   "w": "没有",
+   "r": "méiyǒu",
+   "m": "to not have",
+   "level": 1
+  },
+  {
+   "id": "hsk1:妹妹",
+   "w": "妹妹",
+   "r": "mèimei",
+   "m": "younger sister",
+   "level": 1
+  },
+  {
+   "id": "hsk1:们",
+   "w": "们",
+   "r": "men",
+   "m": "plural suffix for pronouns and nouns",
+   "level": 1
+  },
+  {
+   "id": "hsk1:米饭",
+   "w": "米饭",
+   "r": "mǐfàn",
+   "m": "cooked rice",
+   "level": 1
+  },
+  {
+   "id": "hsk1:面包",
+   "w": "面包",
+   "r": "miànbāo",
+   "m": "bread",
+   "level": 1
+  },
+  {
+   "id": "hsk1:面条儿",
+   "w": "面条儿",
+   "r": "miàntiáor",
+   "m": "noodles",
+   "level": 1
+  },
+  {
+   "id": "hsk1:明年",
+   "w": "明年",
+   "r": "míngnián",
+   "m": "next year",
+   "level": 1
+  },
+  {
+   "id": "hsk1:明天",
+   "w": "明天",
+   "r": "míngtiān",
+   "m": "tomorrow",
+   "level": 1
+  },
+  {
+   "id": "hsk1:名字",
+   "w": "名字",
+   "r": "míngzi",
+   "m": "name",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哪",
+   "w": "哪",
+   "r": "nǎ",
+   "m": "which",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哪个",
+   "w": "哪个",
+   "r": "nǎge",
+   "m": "which one",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哪里",
+   "w": "哪里",
+   "r": "nǎlǐ",
+   "m": "where",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哪儿",
+   "w": "哪儿",
+   "r": "nǎr",
+   "m": "where",
+   "level": 1
+  },
+  {
+   "id": "hsk1:哪些",
+   "w": "哪些",
+   "r": "nǎxiē",
+   "m": "which ones",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那",
+   "w": "那",
+   "r": "nà",
+   "m": "that; (then)",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那边",
+   "w": "那边",
+   "r": "nàbiān",
+   "m": "over there",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那个",
+   "w": "那个",
+   "r": "nàge",
+   "m": "that one",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那里",
+   "w": "那里",
+   "r": "nàlǐ",
+   "m": "there",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那儿",
+   "w": "那儿",
+   "r": "nàr",
+   "m": "there",
+   "level": 1
+  },
+  {
+   "id": "hsk1:那些",
+   "w": "那些",
+   "r": "nàxiē",
+   "m": "those",
+   "level": 1
+  },
+  {
+   "id": "hsk1:男",
+   "w": "男",
+   "r": "nán",
+   "m": "male",
+   "level": 1
+  },
+  {
+   "id": "hsk1:男朋友",
+   "w": "男朋友",
+   "r": "nánpéngyou",
+   "m": "boyfriend",
+   "level": 1
+  },
+  {
+   "id": "hsk1:呢",
+   "w": "呢",
+   "r": "ne",
+   "m": "question or continuation particle",
+   "level": 1
+  },
+  {
+   "id": "hsk1:能",
+   "w": "能",
+   "r": "néng",
+   "m": "can, be able to",
+   "level": 1
+  },
+  {
+   "id": "hsk1:你",
+   "w": "你",
+   "r": "nǐ",
+   "m": "you",
+   "level": 1
+  },
+  {
+   "id": "hsk1:你好",
+   "w": "你好",
+   "r": "nǐ hǎo",
+   "m": "hello",
+   "level": 1
+  },
+  {
+   "id": "hsk1:你们",
+   "w": "你们",
+   "r": "nǐmen",
+   "m": "you plural",
+   "level": 1
+  },
+  {
+   "id": "hsk1:年",
+   "w": "年",
+   "r": "nián",
+   "m": "year; measure word for years",
+   "level": 1
+  },
+  {
+   "id": "hsk1:您",
+   "w": "您",
+   "r": "nín",
+   "m": "you",
+   "level": 1
+  },
+  {
+   "id": "hsk1:牛奶",
+   "w": "牛奶",
+   "r": "niúnǎi",
+   "m": "milk",
+   "level": 1
+  },
+  {
+   "id": "hsk1:女",
+   "w": "女",
+   "r": "nǚ",
+   "m": "female",
+   "level": 1
+  },
+  {
+   "id": "hsk1:女儿",
+   "w": "女儿",
+   "r": "nǚ’ér",
+   "m": "daughter",
+   "level": 1
+  },
+  {
+   "id": "hsk1:女朋友",
+   "w": "女朋友",
+   "r": "nǚpéngyou",
+   "m": "girlfriend",
+   "level": 1
+  },
+  {
+   "id": "hsk1:女士",
+   "w": "女士",
+   "r": "nǚshì",
+   "m": "lady, Ms.",
+   "level": 1
+  },
+  {
+   "id": "hsk1:朋友",
+   "w": "朋友",
+   "r": "péngyou",
+   "m": "friend",
+   "level": 1
+  },
+  {
+   "id": "hsk1:便宜",
+   "w": "便宜",
+   "r": "piányi",
+   "m": "cheap",
+   "level": 1
+  },
+  {
+   "id": "hsk1:漂亮",
+   "w": "漂亮",
+   "r": "piàoliang",
+   "m": "beautiful",
+   "level": 1
+  },
+  {
+   "id": "hsk1:苹果",
+   "w": "苹果",
+   "r": "píngguǒ",
+   "m": "apple",
+   "level": 1
+  },
+  {
+   "id": "hsk1:七",
+   "w": "七",
+   "r": "qī",
+   "m": "seven",
+   "level": 1
+  },
+  {
+   "id": "hsk1:起床",
+   "w": "起床",
+   "r": "qǐchuáng",
+   "m": "to get up",
+   "level": 1
+  },
+  {
+   "id": "hsk1:千",
+   "w": "千",
+   "r": "qiān",
+   "m": "thousand",
+   "level": 1
+  },
+  {
+   "id": "hsk1:前",
+   "w": "前",
+   "r": "qián",
+   "m": "front, before",
+   "level": 1
+  },
+  {
+   "id": "hsk1:钱",
+   "w": "钱",
+   "r": "qián",
+   "m": "money",
+   "level": 1
+  },
+  {
+   "id": "hsk1:请",
+   "w": "请",
+   "r": "qǐng",
+   "m": "please",
+   "level": 1
+  },
+  {
+   "id": "hsk1:请问",
+   "w": "请问",
+   "r": "qǐngwèn",
+   "m": "may I ask",
+   "level": 1
+  },
+  {
+   "id": "hsk1:去",
+   "w": "去",
+   "r": "qù",
+   "m": "to go",
+   "level": 1
+  },
+  {
+   "id": "hsk1:去年",
+   "w": "去年",
+   "r": "qùnián",
+   "m": "last year",
+   "level": 1
+  },
+  {
+   "id": "hsk1:热",
+   "w": "热",
+   "r": "rè",
+   "m": "hot",
+   "level": 1
+  },
+  {
+   "id": "hsk1:人",
+   "w": "人",
+   "r": "rén",
+   "m": "person",
+   "level": 1
+  },
+  {
+   "id": "hsk1:认识",
+   "w": "认识",
+   "r": "rènshi",
+   "m": "to know, to recognize",
+   "level": 1
+  },
+  {
+   "id": "hsk1:日",
+   "w": "日",
+   "r": "rì",
+   "m": "measure word for days; (sun)",
+   "level": 1
+  },
+  {
+   "id": "hsk1:三",
+   "w": "三",
+   "r": "sān",
+   "m": "three",
+   "level": 1
+  },
+  {
+   "id": "hsk1:商店",
+   "w": "商店",
+   "r": "shāngdiàn",
+   "m": "store, shop",
+   "level": 1
+  },
+  {
+   "id": "hsk1:上",
+   "w": "上",
+   "r": "shàng",
+   "m": "up, above; to go up",
+   "level": 1
+  },
+  {
+   "id": "hsk1:上班",
+   "w": "上班",
+   "r": "shàngbān",
+   "m": "to go to work",
+   "level": 1
+  },
+  {
+   "id": "hsk1:上课",
+   "w": "上课",
+   "r": "shàngkè",
+   "m": "to attend class",
+   "level": 1
+  },
+  {
+   "id": "hsk1:上午",
+   "w": "上午",
+   "r": "shàngwǔ",
+   "m": "morning",
+   "level": 1
+  },
+  {
+   "id": "hsk1:上学",
+   "w": "上学",
+   "r": "shàngxué",
+   "m": "to go to school",
+   "level": 1
+  },
+  {
+   "id": "hsk1:少",
+   "w": "少",
+   "r": "shǎo",
+   "m": "few, little; to lack",
+   "level": 1
+  },
+  {
+   "id": "hsk1:谁",
+   "w": "谁",
+   "r": "shéi/shuí",
+   "m": "who",
+   "level": 1
+  },
+  {
+   "id": "hsk1:什么",
+   "w": "什么",
+   "r": "shénme",
+   "m": "what",
+   "level": 1
+  },
+  {
+   "id": "hsk1:生病",
+   "w": "生病",
+   "r": "shēngbìng",
+   "m": "to get sick",
+   "level": 1
+  },
+  {
+   "id": "hsk1:十",
+   "w": "十",
+   "r": "shí",
+   "m": "ten",
+   "level": 1
+  },
+  {
+   "id": "hsk1:时候",
+   "w": "时候",
+   "r": "shíhou",
+   "m": "moment, time",
+   "level": 1
+  },
+  {
+   "id": "hsk1:时间",
+   "w": "时间",
+   "r": "shíjiān",
+   "m": "time",
+   "level": 1
+  },
+  {
+   "id": "hsk1:事",
+   "w": "事",
+   "r": "shì",
+   "m": "matter, thing",
+   "level": 1
+  },
+  {
+   "id": "hsk1:是",
+   "w": "是",
+   "r": "shì",
+   "m": "to be",
+   "level": 1
+  },
+  {
+   "id": "hsk1:手机",
+   "w": "手机",
+   "r": "shǒujī",
+   "m": "cell phone",
+   "level": 1
+  },
+  {
+   "id": "hsk1:书",
+   "w": "书",
+   "r": "shū",
+   "m": "book",
+   "level": 1
+  },
+  {
+   "id": "hsk1:书店",
+   "w": "书店",
+   "r": "shūdiàn",
+   "m": "bookstore",
+   "level": 1
+  },
+  {
+   "id": "hsk1:水",
+   "w": "水",
+   "r": "shuǐ",
+   "m": "water",
+   "level": 1
+  },
+  {
+   "id": "hsk1:水果",
+   "w": "水果",
+   "r": "shuǐguǒ",
+   "m": "fruit",
+   "level": 1
+  },
+  {
+   "id": "hsk1:睡",
+   "w": "睡",
+   "r": "shuì",
+   "m": "to sleep",
+   "level": 1
+  },
+  {
+   "id": "hsk1:睡觉",
+   "w": "睡觉",
+   "r": "shuìjiào",
+   "m": "to sleep",
+   "level": 1
+  },
+  {
+   "id": "hsk1:说",
+   "w": "说",
+   "r": "shuō",
+   "m": "to speak, to say",
+   "level": 1
+  },
+  {
+   "id": "hsk1:说话",
+   "w": "说话",
+   "r": "shuōhuà",
+   "m": "to talk",
+   "level": 1
+  },
+  {
+   "id": "hsk1:四",
+   "w": "四",
+   "r": "sì",
+   "m": "four",
+   "level": 1
+  },
+  {
+   "id": "hsk1:岁",
+   "w": "岁",
+   "r": "suì",
+   "m": "measure word for age",
+   "level": 1
+  },
+  {
+   "id": "hsk1:他",
+   "w": "他",
+   "r": "tā",
+   "m": "he, him",
+   "level": 1
+  },
+  {
+   "id": "hsk1:它",
+   "w": "它",
+   "r": "tā",
+   "m": "it",
+   "level": 1
+  },
+  {
+   "id": "hsk1:她",
+   "w": "她",
+   "r": "tā",
+   "m": "she",
+   "level": 1
+  },
+  {
+   "id": "hsk1:他们",
+   "w": "他们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1
+  },
+  {
+   "id": "hsk1:它们",
+   "w": "它们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1
+  },
+  {
+   "id": "hsk1:她们",
+   "w": "她们",
+   "r": "tāmen",
+   "m": "they",
+   "level": 1
+  },
+  {
+   "id": "hsk1:太",
+   "w": "太",
+   "r": "tài",
+   "m": "too, extremely",
+   "level": 1
+  },
+  {
+   "id": "hsk1:天",
+   "w": "天",
+   "r": "tiān",
+   "m": "day; measure word for days",
+   "level": 1
+  },
+  {
+   "id": "hsk1:天气",
+   "w": "天气",
+   "r": "tiānqì",
+   "m": "weather",
+   "level": 1
+  },
+  {
+   "id": "hsk1:听",
+   "w": "听",
+   "r": "tīng",
+   "m": "to listen",
+   "level": 1
+  },
+  {
+   "id": "hsk1:听见",
+   "w": "听见",
+   "r": "tīngjiàn",
+   "m": "to hear",
+   "level": 1
+  },
+  {
+   "id": "hsk1:同学",
+   "w": "同学",
+   "r": "tóngxué",
+   "m": "classmate",
+   "level": 1
+  },
+  {
+   "id": "hsk1:外",
+   "w": "外",
+   "r": "wài",
+   "m": "outside, exterior",
+   "level": 1
+  },
+  {
+   "id": "hsk1:外边",
+   "w": "外边",
+   "r": "wàibian",
+   "m": "outside",
+   "level": 1
+  },
+  {
+   "id": "hsk1:玩",
+   "w": "玩",
+   "r": "wán",
+   "m": "to play",
+   "level": 1
+  },
+  {
+   "id": "hsk1:晚",
+   "w": "晚",
+   "r": "wǎn",
+   "m": "late",
+   "level": 1
+  },
+  {
+   "id": "hsk1:晚饭",
+   "w": "晚饭",
+   "r": "wǎnfàn",
+   "m": "dinner",
+   "level": 1
+  },
+  {
+   "id": "hsk1:晚上",
+   "w": "晚上",
+   "r": "wǎnshang",
+   "m": "evening",
+   "level": 1
+  },
+  {
+   "id": "hsk1:喂",
+   "w": "喂",
+   "r": "wèi",
+   "m": "hello",
+   "level": 1
+  },
+  {
+   "id": "hsk1:问",
+   "w": "问",
+   "r": "wèn",
+   "m": "to ask",
+   "level": 1
+  },
+  {
+   "id": "hsk1:问题",
+   "w": "问题",
+   "r": "wèntí",
+   "m": "question",
+   "level": 1
+  },
+  {
+   "id": "hsk1:我",
+   "w": "我",
+   "r": "wǒ",
+   "m": "I",
+   "level": 1
+  },
+  {
+   "id": "hsk1:我们",
+   "w": "我们",
+   "r": "wǒmen",
+   "m": "we",
+   "level": 1
+  },
+  {
+   "id": "hsk1:五",
+   "w": "五",
+   "r": "wǔ",
+   "m": "five",
+   "level": 1
+  },
+  {
+   "id": "hsk1:午饭",
+   "w": "午饭",
+   "r": "wǔfàn",
+   "m": "lunch",
+   "level": 1
+  },
+  {
+   "id": "hsk1:喜欢",
+   "w": "喜欢",
+   "r": "xǐhuan",
+   "m": "to like",
+   "level": 1
+  },
+  {
+   "id": "hsk1:下",
+   "w": "下",
+   "r": "xià",
+   "m": "down, below",
+   "level": 1
+  },
+  {
+   "id": "hsk1:下雨",
+   "w": "下雨",
+   "r": "xià yǔ",
+   "m": "to rain",
+   "level": 1
+  },
+  {
+   "id": "hsk1:下班",
+   "w": "下班",
+   "r": "xiàbān",
+   "m": "to get off work",
+   "level": 1
+  },
+  {
+   "id": "hsk1:下课",
+   "w": "下课",
+   "r": "xiàkè",
+   "m": "to finish class",
+   "level": 1
+  },
+  {
+   "id": "hsk1:下午",
+   "w": "下午",
+   "r": "xiàwǔ",
+   "m": "afternoon",
+   "level": 1
+  },
+  {
+   "id": "hsk1:先生",
+   "w": "先生",
+   "r": "xiānsheng",
+   "m": "Mr., husband",
+   "level": 1
+  },
+  {
+   "id": "hsk1:现在",
+   "w": "现在",
+   "r": "xiànzài",
+   "m": "now",
+   "level": 1
+  },
+  {
+   "id": "hsk1:想",
+   "w": "想",
+   "r": "xiǎng",
+   "m": "to think; to want",
+   "level": 1
+  },
+  {
+   "id": "hsk1:小",
+   "w": "小",
+   "r": "xiǎo",
+   "m": "small",
+   "level": 1
+  },
+  {
+   "id": "hsk1:小朋友",
+   "w": "小朋友",
+   "r": "xiǎopéngyǒu",
+   "m": "little friend, child",
+   "level": 1
+  },
+  {
+   "id": "hsk1:小时",
+   "w": "小时",
+   "r": "xiǎoshí",
+   "m": "hour",
+   "level": 1
+  },
+  {
+   "id": "hsk1:小学",
+   "w": "小学",
+   "r": "xiǎoxué",
+   "m": "primary school",
+   "level": 1
+  },
+  {
+   "id": "hsk1:小学生",
+   "w": "小学生",
+   "r": "xiǎoxuéshēng",
+   "m": "primary school student",
+   "level": 1
+  },
+  {
+   "id": "hsk1:些",
+   "w": "些",
+   "r": "xiē",
+   "m": "some (measure word)",
+   "level": 1
+  },
+  {
+   "id": "hsk1:写",
+   "w": "写",
+   "r": "xiě",
+   "m": "to write",
+   "level": 1
+  },
+  {
+   "id": "hsk1:谢谢",
+   "w": "谢谢",
+   "r": "xièxie",
+   "m": "to thank",
+   "level": 1
+  },
+  {
+   "id": "hsk1:新",
+   "w": "新",
+   "r": "xīn",
+   "m": "new",
+   "level": 1
+  },
+  {
+   "id": "hsk1:星期",
+   "w": "星期",
+   "r": "xīngqī",
+   "m": "week",
+   "level": 1
+  },
+  {
+   "id": "hsk1:星期日",
+   "w": "星期日",
+   "r": "xīngqīrì",
+   "m": "Sunday",
+   "level": 1
+  },
+  {
+   "id": "hsk1:星期天",
+   "w": "星期天",
+   "r": "xīngqītiān",
+   "m": "Sunday",
+   "level": 1
+  },
+  {
+   "id": "hsk1:休息",
+   "w": "休息",
+   "r": "xiūxi",
+   "m": "to rest",
+   "level": 1
+  },
+  {
+   "id": "hsk1:学",
+   "w": "学",
+   "r": "xué",
+   "m": "to learn, to study",
+   "level": 1
+  },
+  {
+   "id": "hsk1:学生",
+   "w": "学生",
+   "r": "xuéshēng",
+   "m": "student",
+   "level": 1
+  },
+  {
+   "id": "hsk1:学习",
+   "w": "学习",
+   "r": "xuéxí",
+   "m": "to study",
+   "level": 1
+  },
+  {
+   "id": "hsk1:学校",
+   "w": "学校",
+   "r": "xuéxiào",
+   "m": "school",
+   "level": 1
+  },
+  {
+   "id": "hsk1:雪",
+   "w": "雪",
+   "r": "xuě",
+   "m": "snow",
+   "level": 1
+  },
+  {
+   "id": "hsk1:要",
+   "w": "要",
+   "r": "yào",
+   "m": "to want, to need",
+   "level": 1
+  },
+  {
+   "id": "hsk1:也",
+   "w": "也",
+   "r": "yě",
+   "m": "also, too",
+   "level": 1
+  },
+  {
+   "id": "hsk1:一",
+   "w": "一",
+   "r": "yī",
+   "m": "one",
+   "level": 1
+  },
+  {
+   "id": "hsk1:衣服",
+   "w": "衣服",
+   "r": "yīfu",
+   "m": "clothes",
+   "level": 1
+  },
+  {
+   "id": "hsk1:医生",
+   "w": "医生",
+   "r": "yīshēng",
+   "m": "doctor",
+   "level": 1
+  },
+  {
+   "id": "hsk1:医院",
+   "w": "医院",
+   "r": "yīyuàn",
+   "m": "hospital",
+   "level": 1
+  },
+  {
+   "id": "hsk1:一半",
+   "w": "一半",
+   "r": "yíbàn",
+   "m": "half",
+   "level": 1
+  },
+  {
+   "id": "hsk1:一下",
+   "w": "一下",
+   "r": "yíxià",
+   "m": "once, a little",
+   "level": 1
+  },
+  {
+   "id": "hsk1:椅子",
+   "w": "椅子",
+   "r": "yǐzi",
+   "m": "chair",
+   "level": 1
+  },
+  {
+   "id": "hsk1:一点儿",
+   "w": "一点儿",
+   "r": "yìdiǎnr",
+   "m": "number-classifier a little",
+   "level": 1
+  },
+  {
+   "id": "hsk1:一些",
+   "w": "一些",
+   "r": "yìxiē",
+   "m": "number-classifier some, a few",
+   "level": 1
+  },
+  {
+   "id": "hsk1:有",
+   "w": "有",
+   "r": "yǒu",
+   "m": "to have, to exist",
+   "level": 1
+  },
+  {
+   "id": "hsk1:有的",
+   "w": "有的",
+   "r": "yǒude",
+   "m": "some of them",
+   "level": 1
+  },
+  {
+   "id": "hsk1:有点儿",
+   "w": "有点儿",
+   "r": "yǒudiǎnr",
+   "m": "a little, slightly",
+   "level": 1
+  },
+  {
+   "id": "hsk1:有些",
+   "w": "有些",
+   "r": "yǒuxiē",
+   "m": "some, some of",
+   "level": 1
+  },
+  {
+   "id": "hsk1:雨",
+   "w": "雨",
+   "r": "yǔ",
+   "m": "rain",
+   "level": 1
+  },
+  {
+   "id": "hsk1:元",
+   "w": "元",
+   "r": "yuán",
+   "m": "yuan",
+   "level": 1
+  },
+  {
+   "id": "hsk1:月",
+   "w": "月",
+   "r": "yuè",
+   "m": "month; moon",
+   "level": 1
+  },
+  {
+   "id": "hsk1:再",
+   "w": "再",
+   "r": "zài",
+   "m": "again, then",
+   "level": 1
+  },
+  {
+   "id": "hsk1:在",
+   "w": "在",
+   "r": "zài",
+   "m": "to be at; in the middle of",
+   "level": 1
+  },
+  {
+   "id": "hsk1:再见",
+   "w": "再见",
+   "r": "zàijiàn",
+   "m": "goodbye",
+   "level": 1
+  },
+  {
+   "id": "hsk1:早",
+   "w": "早",
+   "r": "zǎo",
+   "m": "early",
+   "level": 1
+  },
+  {
+   "id": "hsk1:早饭",
+   "w": "早饭",
+   "r": "zǎofàn",
+   "m": "breakfast",
+   "level": 1
+  },
+  {
+   "id": "hsk1:早上",
+   "w": "早上",
+   "r": "zǎoshang",
+   "m": "morning",
+   "level": 1
+  },
+  {
+   "id": "hsk1:怎么",
+   "w": "怎么",
+   "r": "zěnme",
+   "m": "how",
+   "level": 1
+  },
+  {
+   "id": "hsk1:怎么样",
+   "w": "怎么样",
+   "r": "zěnmeyàng",
+   "m": "how about, what do you think",
+   "level": 1
+  },
+  {
+   "id": "hsk1:找",
+   "w": "找",
+   "r": "zhǎo",
+   "m": "to look for",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这",
+   "w": "这",
+   "r": "zhè",
+   "m": "this",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这边",
+   "w": "这边",
+   "r": "zhèbiān",
+   "m": "here",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这个",
+   "w": "这个",
+   "r": "zhège",
+   "m": "this one",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这里",
+   "w": "这里",
+   "r": "zhèlǐ",
+   "m": "here",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这儿",
+   "w": "这儿",
+   "r": "zhèr",
+   "m": "here",
+   "level": 1
+  },
+  {
+   "id": "hsk1:这些",
+   "w": "这些",
+   "r": "zhèxiē",
+   "m": "these",
+   "level": 1
+  },
+  {
+   "id": "hsk1:真",
+   "w": "真",
+   "r": "zhēn",
+   "m": "really; (true)",
+   "level": 1
+  },
+  {
+   "id": "hsk1:正在",
+   "w": "正在",
+   "r": "zhèngzài",
+   "m": "in the process of",
+   "level": 1
+  },
+  {
+   "id": "hsk1:只",
+   "w": "只",
+   "r": "zhī",
+   "m": "measure word for animals",
+   "level": 1
+  },
+  {
+   "id": "hsk1:知道",
+   "w": "知道",
+   "r": "zhīdào",
+   "m": "to know",
+   "level": 1
+  },
+  {
+   "id": "hsk1:中国",
+   "w": "中国",
+   "r": "Zhōngguó",
+   "m": "China",
+   "level": 1
+  },
+  {
+   "id": "hsk1:中文",
+   "w": "中文",
+   "r": "Zhōngwén",
+   "m": "Chinese language",
+   "level": 1
+  },
+  {
+   "id": "hsk1:中午",
+   "w": "中午",
+   "r": "zhōngwǔ",
+   "m": "noon",
+   "level": 1
+  },
+  {
+   "id": "hsk1:中学",
+   "w": "中学",
+   "r": "zhōngxué",
+   "m": "middle school",
+   "level": 1
+  },
+  {
+   "id": "hsk1:中学生",
+   "w": "中学生",
+   "r": "zhōngxuéshēng",
+   "m": "middle school student",
+   "level": 1
+  },
+  {
+   "id": "hsk1:住",
+   "w": "住",
+   "r": "zhù",
+   "m": "to live, to reside",
+   "level": 1
+  },
+  {
+   "id": "hsk1:桌子",
+   "w": "桌子",
+   "r": "zhuōzi",
+   "m": "table, desk",
+   "level": 1
+  },
+  {
+   "id": "hsk1:字",
+   "w": "字",
+   "r": "zì",
+   "m": "character, script",
+   "level": 1
+  },
+  {
+   "id": "hsk1:昨天",
+   "w": "昨天",
+   "r": "zuótiān",
+   "m": "yesterday",
+   "level": 1
+  },
+  {
+   "id": "hsk1:坐",
+   "w": "坐",
+   "r": "zuò",
+   "m": "to sit",
+   "level": 1
+  },
+  {
+   "id": "hsk1:做",
+   "w": "做",
+   "r": "zuò",
+   "m": "to do, to make",
+   "level": 1
+  },
+  {
+   "id": "hsk1:做饭",
+   "w": "做饭",
+   "r": "zuò fàn",
+   "m": "to cook",
+   "level": 1
+  },
+  {
+   "id": "hsk2:啊",
+   "w": "啊",
+   "r": "a",
+   "m": "ah, oh",
+   "level": 2
+  },
+  {
+   "id": "hsk2:爱好",
+   "w": "爱好",
+   "r": "àihào",
+   "m": "to like; hobby",
+   "level": 2
+  },
+  {
+   "id": "hsk2:白色",
+   "w": "白色",
+   "r": "báisè",
+   "m": "white",
+   "level": 2
+  },
+  {
+   "id": "hsk2:班",
+   "w": "班",
+   "r": "bān",
+   "m": "class, team",
+   "level": 2
+  },
+  {
+   "id": "hsk2:帮",
+   "w": "帮",
+   "r": "bāng",
+   "m": "to help",
+   "level": 2
+  },
+  {
+   "id": "hsk2:帮忙",
+   "w": "帮忙",
+   "r": "bāngmáng",
+   "m": "to help",
+   "level": 2
+  },
+  {
+   "id": "hsk2:包",
+   "w": "包",
+   "r": "bāo",
+   "m": "to wrap, to pack",
+   "level": 2
+  },
+  {
+   "id": "hsk2:本子",
+   "w": "本子",
+   "r": "běnzi",
+   "m": "notebook",
+   "level": 2
+  },
+  {
+   "id": "hsk2:比",
+   "w": "比",
+   "r": "bǐ",
+   "m": "to compare; than",
+   "level": 2
+  },
+  {
+   "id": "hsk2:笔",
+   "w": "笔",
+   "r": "bǐ",
+   "m": "pen",
+   "level": 2
+  },
+  {
+   "id": "hsk2:别",
+   "w": "别",
+   "r": "bié",
+   "m": "don't, not bad",
+   "level": 2
+  },
+  {
+   "id": "hsk2:不错",
+   "w": "不错",
+   "r": "búcuò",
+   "m": "not bad, pretty good",
+   "level": 2
+  },
+  {
+   "id": "hsk2:不好意思",
+   "w": "不好意思",
+   "r": "bù hǎoyìsi",
+   "m": "sorry, embarrassed",
+   "level": 2
+  },
+  {
+   "id": "hsk2:长",
+   "w": "长",
+   "r": "cháng",
+   "m": "long",
+   "level": 2
+  },
+  {
+   "id": "hsk2:车站",
+   "w": "车站",
+   "r": "chēzhàn",
+   "m": "station",
+   "level": 2
+  },
+  {
+   "id": "hsk2:出",
+   "w": "出",
+   "r": "chū",
+   "m": "to go out, to leave",
+   "level": 2
+  },
+  {
+   "id": "hsk2:出国",
+   "w": "出国",
+   "r": "chūguó",
+   "m": "to go abroad",
+   "level": 2
+  },
+  {
+   "id": "hsk2:出来",
+   "w": "出来",
+   "r": "chūlái",
+   "m": "to come out",
+   "level": 2
+  },
+  {
+   "id": "hsk2:出门",
+   "w": "出门",
+   "r": "chūmén",
+   "m": "to go out",
+   "level": 2
+  },
+  {
+   "id": "hsk2:出去",
+   "w": "出去",
+   "r": "chūqù",
+   "m": "to go out",
+   "level": 2
+  },
+  {
+   "id": "hsk2:床",
+   "w": "床",
+   "r": "chuáng",
+   "m": "bed",
+   "level": 2
+  },
+  {
+   "id": "hsk2:词",
+   "w": "词",
+   "r": "cí",
+   "m": "word, term",
+   "level": 2
+  },
+  {
+   "id": "hsk2:次",
+   "w": "次",
+   "r": "cì",
+   "m": "measure word of time or occasion",
+   "level": 2
+  },
+  {
+   "id": "hsk2:从",
+   "w": "从",
+   "r": "cóng",
+   "m": "from; (ever)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:从小",
+   "w": "从小",
+   "r": "cóngxiǎo",
+   "m": "from childhood",
+   "level": 2
+  },
+  {
+   "id": "hsk2:错",
+   "w": "错",
+   "r": "cuò",
+   "m": "wrong, mistaken",
+   "level": 2
+  },
+  {
+   "id": "hsk2:打",
+   "w": "打",
+   "r": "dǎ",
+   "m": "to hit, to play, to make",
+   "level": 2
+  },
+  {
+   "id": "hsk2:打车",
+   "w": "打车",
+   "r": "dǎchē",
+   "m": "to take a taxi",
+   "level": 2
+  },
+  {
+   "id": "hsk2:打开",
+   "w": "打开",
+   "r": "dǎkāi",
+   "m": "to open",
+   "level": 2
+  },
+  {
+   "id": "hsk2:但",
+   "w": "但",
+   "r": "dàn",
+   "m": "but, however; (only, merely)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:但是",
+   "w": "但是",
+   "r": "dànshì",
+   "m": "but, however",
+   "level": 2
+  },
+  {
+   "id": "hsk2:得",
+   "w": "得",
+   "r": "de",
+   "m": "particle indicating degree or manner",
+   "level": 2
+  },
+  {
+   "id": "hsk2:地",
+   "w": "地",
+   "r": "de",
+   "m": "adverb-forming particle",
+   "level": 2
+  },
+  {
+   "id": "hsk2:等",
+   "w": "等",
+   "r": "děng",
+   "m": "to wait; (and so on, until)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:地铁",
+   "w": "地铁",
+   "r": "dìtiě",
+   "m": "subway, metro",
+   "level": 2
+  },
+  {
+   "id": "hsk2:点",
+   "w": "点",
+   "r": "diǎn",
+   "m": "to light, to ignite",
+   "level": 2
+  },
+  {
+   "id": "hsk2:懂",
+   "w": "懂",
+   "r": "dǒng",
+   "m": "to understand",
+   "level": 2
+  },
+  {
+   "id": "hsk2:动",
+   "w": "动",
+   "r": "dòng",
+   "m": "to move, to act",
+   "level": 2
+  },
+  {
+   "id": "hsk2:饭馆",
+   "w": "饭馆",
+   "r": "fànguǎn",
+   "m": "restaurant",
+   "level": 2
+  },
+  {
+   "id": "hsk2:飞",
+   "w": "飞",
+   "r": "fēi",
+   "m": "to fly",
+   "level": 2
+  },
+  {
+   "id": "hsk2:高",
+   "w": "高",
+   "r": "gāo",
+   "m": "tall, high; height",
+   "level": 2
+  },
+  {
+   "id": "hsk2:高中",
+   "w": "高中",
+   "r": "gāozhōng",
+   "m": "high school",
+   "level": 2
+  },
+  {
+   "id": "hsk2:告诉",
+   "w": "告诉",
+   "r": "gàosu",
+   "m": "to tell",
+   "level": 2
+  },
+  {
+   "id": "hsk2:个子",
+   "w": "个子",
+   "r": "gèzi",
+   "m": "height, stature",
+   "level": 2
+  },
+  {
+   "id": "hsk2:跟",
+   "w": "跟",
+   "r": "gēn",
+   "m": "with",
+   "level": 2
+  },
+  {
+   "id": "hsk2:公交车",
+   "w": "公交车",
+   "r": "gōngjiāochē",
+   "m": "bus",
+   "level": 2
+  },
+  {
+   "id": "hsk2:过",
+   "w": "过",
+   "r": "guò",
+   "m": "to pass, to cross; excessive",
+   "level": 2
+  },
+  {
+   "id": "hsk2:过来",
+   "w": "过来",
+   "r": "guòlái",
+   "m": "to come over",
+   "level": 2
+  },
+  {
+   "id": "hsk2:过年",
+   "w": "过年",
+   "r": "guònián",
+   "m": "to celebrate the New Year",
+   "level": 2
+  },
+  {
+   "id": "hsk2:过去",
+   "w": "过去",
+   "r": "guòqù",
+   "m": "to go over",
+   "level": 2
+  },
+  {
+   "id": "hsk2:过#2",
+   "w": "过",
+   "r": "guo",
+   "m": "particle indicating past experience",
+   "level": 2
+  },
+  {
+   "id": "hsk2:还是",
+   "w": "还是",
+   "r": "háishi",
+   "m": "still; or",
+   "level": 2
+  },
+  {
+   "id": "hsk2:黑色",
+   "w": "黑色",
+   "r": "hēisè",
+   "m": "black",
+   "level": 2
+  },
+  {
+   "id": "hsk2:红茶",
+   "w": "红茶",
+   "r": "hóngchá",
+   "m": "black tea",
+   "level": 2
+  },
+  {
+   "id": "hsk2:红色",
+   "w": "红色",
+   "r": "hóngsè",
+   "m": "red",
+   "level": 2
+  },
+  {
+   "id": "hsk2:后面",
+   "w": "后面",
+   "r": "hòumiàn",
+   "m": "behind, back",
+   "level": 2
+  },
+  {
+   "id": "hsk2:花",
+   "w": "花",
+   "r": "huā",
+   "m": "to spend (money or time)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:花#2",
+   "w": "花",
+   "r": "huā",
+   "m": "flower; (colorful)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:画",
+   "w": "画",
+   "r": "huà",
+   "m": "to draw, to paint",
+   "level": 2
+  },
+  {
+   "id": "hsk2:坏",
+   "w": "坏",
+   "r": "huài",
+   "m": "bad, broken",
+   "level": 2
+  },
+  {
+   "id": "hsk2:回来",
+   "w": "回来",
+   "r": "huílái",
+   "m": "to come back",
+   "level": 2
+  },
+  {
+   "id": "hsk2:回去",
+   "w": "回去",
+   "r": "huíqù",
+   "m": "to go back",
+   "level": 2
+  },
+  {
+   "id": "hsk2:机场",
+   "w": "机场",
+   "r": "jīchǎng",
+   "m": "airport",
+   "level": 2
+  },
+  {
+   "id": "hsk2:机票",
+   "w": "机票",
+   "r": "jīpiào",
+   "m": "airplane ticket",
+   "level": 2
+  },
+  {
+   "id": "hsk2:记得",
+   "w": "记得",
+   "r": "jìde",
+   "m": "to remember",
+   "level": 2
+  },
+  {
+   "id": "hsk2:间",
+   "w": "间",
+   "r": "jiān",
+   "m": "measure word for rooms",
+   "level": 2
+  },
+  {
+   "id": "hsk2:教",
+   "w": "教",
+   "r": "jiāo",
+   "m": "to teach",
+   "level": 2
+  },
+  {
+   "id": "hsk2:教室",
+   "w": "教室",
+   "r": "jiàoshì",
+   "m": "classroom",
+   "level": 2
+  },
+  {
+   "id": "hsk2:介绍",
+   "w": "介绍",
+   "r": "jièshào",
+   "m": "to introduce",
+   "level": 2
+  },
+  {
+   "id": "hsk2:进",
+   "w": "进",
+   "r": "jìn",
+   "m": "to enter",
+   "level": 2
+  },
+  {
+   "id": "hsk2:近",
+   "w": "近",
+   "r": "jìn",
+   "m": "near, close",
+   "level": 2
+  },
+  {
+   "id": "hsk2:进来",
+   "w": "进来",
+   "r": "jìnlái",
+   "m": "to come in",
+   "level": 2
+  },
+  {
+   "id": "hsk2:进去",
+   "w": "进去",
+   "r": "jìnqù",
+   "m": "to go in",
+   "level": 2
+  },
+  {
+   "id": "hsk2:经常",
+   "w": "经常",
+   "r": "jīngcháng",
+   "m": "often",
+   "level": 2
+  },
+  {
+   "id": "hsk2:酒店",
+   "w": "酒店",
+   "r": "jiǔdiàn",
+   "m": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hsk2:就",
+   "w": "就",
+   "r": "jiù",
+   "m": "just, then",
+   "level": 2
+  },
+  {
+   "id": "hsk2:咖啡",
+   "w": "咖啡",
+   "r": "kāfēi",
+   "m": "coffee",
+   "level": 2
+  },
+  {
+   "id": "hsk2:开始",
+   "w": "开始",
+   "r": "kāishǐ",
+   "m": "to start; beginning",
+   "level": 2
+  },
+  {
+   "id": "hsk2:开学",
+   "w": "开学",
+   "r": "kāixué",
+   "m": "school starts",
+   "level": 2
+  },
+  {
+   "id": "hsk2:考",
+   "w": "考",
+   "r": "kǎo",
+   "m": "to test, to take an exam",
+   "level": 2
+  },
+  {
+   "id": "hsk2:考试",
+   "w": "考试",
+   "r": "kǎoshì",
+   "m": "to take an exam",
+   "level": 2
+  },
+  {
+   "id": "hsk2:可能",
+   "w": "可能",
+   "r": "kěnéng",
+   "m": "possible; may",
+   "level": 2
+  },
+  {
+   "id": "hsk2:裤子",
+   "w": "裤子",
+   "r": "kùzi",
+   "m": "pants",
+   "level": 2
+  },
+  {
+   "id": "hsk2:快",
+   "w": "快",
+   "r": "kuài",
+   "m": "fast; soon, quickly",
+   "level": 2
+  },
+  {
+   "id": "hsk2:快乐",
+   "w": "快乐",
+   "r": "kuàilè",
+   "m": "happy, joyful",
+   "level": 2
+  },
+  {
+   "id": "hsk2:快要",
+   "w": "快要",
+   "r": "kuàiyào",
+   "m": "soon, almost",
+   "level": 2
+  },
+  {
+   "id": "hsk2:篮球",
+   "w": "篮球",
+   "r": "lánqiú",
+   "m": "basketball",
+   "level": 2
+  },
+  {
+   "id": "hsk2:累",
+   "w": "累",
+   "r": "lèi",
+   "m": "tired; to tire",
+   "level": 2
+  },
+  {
+   "id": "hsk2:离",
+   "w": "离",
+   "r": "lí",
+   "m": "to leave, to be away from",
+   "level": 2
+  },
+  {
+   "id": "hsk2:里面",
+   "w": "里面",
+   "r": "lǐmiàn",
+   "m": "inside",
+   "level": 2
+  },
+  {
+   "id": "hsk2:楼",
+   "w": "楼",
+   "r": "lóu",
+   "m": "building, floor",
+   "level": 2
+  },
+  {
+   "id": "hsk2:路",
+   "w": "路",
+   "r": "lù",
+   "m": "road, path",
+   "level": 2
+  },
+  {
+   "id": "hsk2:路上",
+   "w": "路上",
+   "r": "lùshang",
+   "m": "on the road",
+   "level": 2
+  },
+  {
+   "id": "hsk2:旅游",
+   "w": "旅游",
+   "r": "lǚyóu",
+   "m": "to travel",
+   "level": 2
+  },
+  {
+   "id": "hsk2:绿茶",
+   "w": "绿茶",
+   "r": "lǜchá",
+   "m": "green tea",
+   "level": 2
+  },
+  {
+   "id": "hsk2:绿色",
+   "w": "绿色",
+   "r": "lǜsè",
+   "m": "green color",
+   "level": 2
+  },
+  {
+   "id": "hsk2:慢",
+   "w": "慢",
+   "r": "màn",
+   "m": "slow",
+   "level": 2
+  },
+  {
+   "id": "hsk2:没意思",
+   "w": "没意思",
+   "r": "méi yìsi",
+   "m": "boring, uninteresting",
+   "level": 2
+  },
+  {
+   "id": "hsk2:每",
+   "w": "每",
+   "r": "měi",
+   "m": "every, each; (per)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:门",
+   "w": "门",
+   "r": "mén",
+   "m": "door, gate",
+   "level": 2
+  },
+  {
+   "id": "hsk2:门口",
+   "w": "门口",
+   "r": "ménkǒu",
+   "m": "doorway, entrance",
+   "level": 2
+  },
+  {
+   "id": "hsk2:门票",
+   "w": "门票",
+   "r": "ménpiào",
+   "m": "ticket",
+   "level": 2
+  },
+  {
+   "id": "hsk2:面",
+   "w": "面",
+   "r": "miàn",
+   "m": "side, face",
+   "level": 2
+  },
+  {
+   "id": "hsk2:名",
+   "w": "名",
+   "r": "míng",
+   "m": "name, reputation",
+   "level": 2
+  },
+  {
+   "id": "hsk2:拿",
+   "w": "拿",
+   "r": "ná",
+   "m": "to take, to hold",
+   "level": 2
+  },
+  {
+   "id": "hsk2:那么",
+   "w": "那么",
+   "r": "nàme",
+   "m": "so, like that; then",
+   "level": 2
+  },
+  {
+   "id": "hsk2:那样",
+   "w": "那样",
+   "r": "nàyàng",
+   "m": "like that",
+   "level": 2
+  },
+  {
+   "id": "hsk2:奶茶",
+   "w": "奶茶",
+   "r": "nǎichá",
+   "m": "milk tea",
+   "level": 2
+  },
+  {
+   "id": "hsk2:奶奶",
+   "w": "奶奶",
+   "r": "nǎinai",
+   "m": "grandmother",
+   "level": 2
+  },
+  {
+   "id": "hsk2:男孩儿",
+   "w": "男孩儿",
+   "r": "nánháir",
+   "m": "boy",
+   "level": 2
+  },
+  {
+   "id": "hsk2:鸟",
+   "w": "鸟",
+   "r": "niǎo",
+   "m": "bird",
+   "level": 2
+  },
+  {
+   "id": "hsk2:女孩儿",
+   "w": "女孩儿",
+   "r": "nǚháir",
+   "m": "girl",
+   "level": 2
+  },
+  {
+   "id": "hsk2:旁边",
+   "w": "旁边",
+   "r": "pángbiān",
+   "m": "side",
+   "level": 2
+  },
+  {
+   "id": "hsk2:跑",
+   "w": "跑",
+   "r": "pǎo",
+   "m": "to run",
+   "level": 2
+  },
+  {
+   "id": "hsk2:跑步",
+   "w": "跑步",
+   "r": "pǎobù",
+   "m": "to run, jogging",
+   "level": 2
+  },
+  {
+   "id": "hsk2:票",
+   "w": "票",
+   "r": "piào",
+   "m": "ticket",
+   "level": 2
+  },
+  {
+   "id": "hsk2:妻子",
+   "w": "妻子",
+   "r": "qīzi",
+   "m": "wife",
+   "level": 2
+  },
+  {
+   "id": "hsk2:起来",
+   "w": "起来",
+   "r": "qǐlái",
+   "m": "to get up, to stand up",
+   "level": 2
+  },
+  {
+   "id": "hsk2:前面",
+   "w": "前面",
+   "r": "qiánmiàn",
+   "m": "front",
+   "level": 2
+  },
+  {
+   "id": "hsk2:晴",
+   "w": "晴",
+   "r": "qíng",
+   "m": "sunny, clear",
+   "level": 2
+  },
+  {
+   "id": "hsk2:球",
+   "w": "球",
+   "r": "qiú",
+   "m": "ball, sphere",
+   "level": 2
+  },
+  {
+   "id": "hsk2:让",
+   "w": "让",
+   "r": "ràng",
+   "m": "to let, to allow; (by)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:肉",
+   "w": "肉",
+   "r": "ròu",
+   "m": "meat",
+   "level": 2
+  },
+  {
+   "id": "hsk2:商场",
+   "w": "商场",
+   "r": "shāngchǎng",
+   "m": "shopping mall",
+   "level": 2
+  },
+  {
+   "id": "hsk2:上来",
+   "w": "上来",
+   "r": "shànglái",
+   "m": "to come up",
+   "level": 2
+  },
+  {
+   "id": "hsk2:上面",
+   "w": "上面",
+   "r": "shàngmiàn",
+   "m": "above, top",
+   "level": 2
+  },
+  {
+   "id": "hsk2:上去",
+   "w": "上去",
+   "r": "shàngqù",
+   "m": "to go up",
+   "level": 2
+  },
+  {
+   "id": "hsk2:上网",
+   "w": "上网",
+   "r": "shàngwǎng",
+   "m": "to go online",
+   "level": 2
+  },
+  {
+   "id": "hsk2:身体",
+   "w": "身体",
+   "r": "shēntǐ",
+   "m": "body",
+   "level": 2
+  },
+  {
+   "id": "hsk2:生日",
+   "w": "生日",
+   "r": "shēngrì",
+   "m": "birthday",
+   "level": 2
+  },
+  {
+   "id": "hsk2:时",
+   "w": "时",
+   "r": "shí",
+   "m": "time, moment; (season, period)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:事情",
+   "w": "事情",
+   "r": "shìqing",
+   "m": "matter, affair",
+   "level": 2
+  },
+  {
+   "id": "hsk2:手",
+   "w": "手",
+   "r": "shǒu",
+   "m": "hand",
+   "level": 2
+  },
+  {
+   "id": "hsk2:手表",
+   "w": "手表",
+   "r": "shǒubiǎo",
+   "m": "watch, wristwatch",
+   "level": 2
+  },
+  {
+   "id": "hsk2:书包",
+   "w": "书包",
+   "r": "shūbāo",
+   "m": "backpack, schoolbag",
+   "level": 2
+  },
+  {
+   "id": "hsk2:舒服",
+   "w": "舒服",
+   "r": "shūfu",
+   "m": "comfortable",
+   "level": 2
+  },
+  {
+   "id": "hsk2:送",
+   "w": "送",
+   "r": "sòng",
+   "m": "to give, to send, to see off",
+   "level": 2
+  },
+  {
+   "id": "hsk2:虽然",
+   "w": "虽然",
+   "r": "suīrán",
+   "m": "although",
+   "level": 2
+  },
+  {
+   "id": "hsk2:所以",
+   "w": "所以",
+   "r": "suǒyǐ",
+   "m": "so, therefore",
+   "level": 2
+  },
+  {
+   "id": "hsk2:疼",
+   "w": "疼",
+   "r": "téng",
+   "m": "painful, sore; (to hurt)",
+   "level": 2
+  },
+  {
+   "id": "hsk2:踢",
+   "w": "踢",
+   "r": "tī",
+   "m": "to kick",
+   "level": 2
+  },
+  {
+   "id": "hsk2:题",
+   "w": "题",
+   "r": "tí",
+   "m": "question, problem, topic",
+   "level": 2
+  },
+  {
+   "id": "hsk2:条",
+   "w": "条",
+   "r": "tiáo",
+   "m": "measure word for long, thin",
+   "level": 2
+  },
+  {
+   "id": "hsk2:跳舞",
+   "w": "跳舞",
+   "r": "tiàowǔ",
+   "m": "to dance",
+   "level": 2
+  },
+  {
+   "id": "hsk2:头",
+   "w": "头",
+   "r": "tóu",
+   "m": "head",
+   "level": 2
+  },
+  {
+   "id": "hsk2:外国",
+   "w": "外国",
+   "r": "wàiguó",
+   "m": "foreign country",
+   "level": 2
+  },
+  {
+   "id": "hsk2:外面",
+   "w": "外面",
+   "r": "wàimiàn",
+   "m": "outside",
+   "level": 2
+  },
+  {
+   "id": "hsk2:完",
+   "w": "完",
+   "r": "wán",
+   "m": "to finish",
+   "level": 2
+  },
+  {
+   "id": "hsk2:万",
+   "w": "万",
+   "r": "wàn",
+   "m": "ten thousand",
+   "level": 2
+  },
+  {
+   "id": "hsk2:往",
+   "w": "往",
+   "r": "wǎng",
+   "m": "to go; toward",
+   "level": 2
+  },
+  {
+   "id": "hsk2:网上",
+   "w": "网上",
+   "r": "wǎngshang",
+   "m": "online",
+   "level": 2
+  },
+  {
+   "id": "hsk2:忘",
+   "w": "忘",
+   "r": "wàng",
+   "m": "to forget",
+   "level": 2
+  },
+  {
+   "id": "hsk2:位",
+   "w": "位",
+   "r": "wèi",
+   "m": "measure word for people",
+   "level": 2
+  },
+  {
+   "id": "hsk2:为什么",
+   "w": "为什么",
+   "r": "wèi shénme",
+   "m": "why",
+   "level": 2
+  },
+  {
+   "id": "hsk2:希望",
+   "w": "希望",
+   "r": "xīwàng",
+   "m": "to hope",
+   "level": 2
+  },
+  {
+   "id": "hsk2:洗",
+   "w": "洗",
+   "r": "xǐ",
+   "m": "to wash",
+   "level": 2
+  },
+  {
+   "id": "hsk2:洗手间",
+   "w": "洗手间",
+   "r": "xǐshǒujiān",
+   "m": "restroom, toilet",
+   "level": 2
+  },
+  {
+   "id": "hsk2:下来",
+   "w": "下来",
+   "r": "xiàlái",
+   "m": "to come down",
+   "level": 2
+  },
+  {
+   "id": "hsk2:下面",
+   "w": "下面",
+   "r": "xiàmiàn",
+   "m": "below, under",
+   "level": 2
+  },
+  {
+   "id": "hsk2:下去",
+   "w": "下去",
+   "r": "xiàqù",
+   "m": "to go down",
+   "level": 2
+  },
+  {
+   "id": "hsk2:小孩儿",
+   "w": "小孩儿",
+   "r": "xiǎoháir",
+   "m": "child, little kid",
+   "level": 2
+  },
+  {
+   "id": "hsk2:小时候",
+   "w": "小时候",
+   "r": "xiǎoshíhou",
+   "m": "childhood",
+   "level": 2
+  },
+  {
+   "id": "hsk2:笑",
+   "w": "笑",
+   "r": "xiào",
+   "m": "to laugh, to smile",
+   "level": 2
+  },
+  {
+   "id": "hsk2:姓",
+   "w": "姓",
+   "r": "xìng",
+   "m": "surname",
+   "level": 2
+  },
+  {
+   "id": "hsk2:姓名",
+   "w": "姓名",
+   "r": "xìngmíng",
+   "m": "full name",
+   "level": 2
+  },
+  {
+   "id": "hsk2:颜色",
+   "w": "颜色",
+   "r": "yánsè",
+   "m": "color",
+   "level": 2
+  },
+  {
+   "id": "hsk2:眼睛",
+   "w": "眼睛",
+   "r": "yǎnjing",
+   "m": "eye",
+   "level": 2
+  },
+  {
+   "id": "hsk2:药",
+   "w": "药",
+   "r": "yào",
+   "m": "medicine, drug",
+   "level": 2
+  },
+  {
+   "id": "hsk2:药店",
+   "w": "药店",
+   "r": "yàodiàn",
+   "m": "pharmacy",
+   "level": 2
+  },
+  {
+   "id": "hsk2:爷爷",
+   "w": "爷爷",
+   "r": "yéye",
+   "m": "grandfather",
+   "level": 2
+  },
+  {
+   "id": "hsk2:一会儿",
+   "w": "一会儿",
+   "r": "yíhuìr",
+   "m": "a while, a moment",
+   "level": 2
+  },
+  {
+   "id": "hsk2:已经",
+   "w": "已经",
+   "r": "yǐjīng",
+   "m": "already",
+   "level": 2
+  },
+  {
+   "id": "hsk2:一起",
+   "w": "一起",
+   "r": "yìqǐ",
+   "m": "together",
+   "level": 2
+  },
+  {
+   "id": "hsk2:意思",
+   "w": "意思",
+   "r": "yìsi",
+   "m": "meaning, idea",
+   "level": 2
+  },
+  {
+   "id": "hsk2:阴",
+   "w": "阴",
+   "r": "yīn",
+   "m": "cloudy",
+   "level": 2
+  },
+  {
+   "id": "hsk2:因为",
+   "w": "因为",
+   "r": "yīnwèi",
+   "m": "because",
+   "level": 2
+  },
+  {
+   "id": "hsk2:游",
+   "w": "游",
+   "r": "yóu",
+   "m": "to swim",
+   "level": 2
+  },
+  {
+   "id": "hsk2:游泳",
+   "w": "游泳",
+   "r": "yóuyǒng",
+   "m": "to swim",
+   "level": 2
+  },
+  {
+   "id": "hsk2:有意思",
+   "w": "有意思",
+   "r": "yǒu yìsi",
+   "m": "interesting, enjoyable",
+   "level": 2
+  },
+  {
+   "id": "hsk2:有时",
+   "w": "有时",
+   "r": "yǒushí",
+   "m": "sometimes",
+   "level": 2
+  },
+  {
+   "id": "hsk2:右",
+   "w": "右",
+   "r": "yòu",
+   "m": "right",
+   "level": 2
+  },
+  {
+   "id": "hsk2:右边",
+   "w": "右边",
+   "r": "yòubian",
+   "m": "right side",
+   "level": 2
+  },
+  {
+   "id": "hsk2:鱼",
+   "w": "鱼",
+   "r": "yú",
+   "m": "fish",
+   "level": 2
+  },
+  {
+   "id": "hsk2:远",
+   "w": "远",
+   "r": "yuǎn",
+   "m": "far",
+   "level": 2
+  },
+  {
+   "id": "hsk2:运动",
+   "w": "运动",
+   "r": "yùndòng",
+   "m": "to move, to exercise",
+   "level": 2
+  },
+  {
+   "id": "hsk2:站",
+   "w": "站",
+   "r": "zhàn",
+   "m": "station, stop; to stand",
+   "level": 2
+  },
+  {
+   "id": "hsk2:丈夫",
+   "w": "丈夫",
+   "r": "zhàngfu",
+   "m": "husband",
+   "level": 2
+  },
+  {
+   "id": "hsk2:这么",
+   "w": "这么",
+   "r": "zhème",
+   "m": "so, such, like this",
+   "level": 2
+  },
+  {
+   "id": "hsk2:这样",
+   "w": "这样",
+   "r": "zhèyàng",
+   "m": "like this, so",
+   "level": 2
+  },
+  {
+   "id": "hsk2:着",
+   "w": "着",
+   "r": "zhe",
+   "m": "ongoing-state particle",
+   "level": 2
+  },
+  {
+   "id": "hsk2:正",
+   "w": "正",
+   "r": "zhèng",
+   "m": "just, exactly, right",
+   "level": 2
+  },
+  {
+   "id": "hsk2:周",
+   "w": "周",
+   "r": "zhōu",
+   "m": "week",
+   "level": 2
+  },
+  {
+   "id": "hsk2:准备",
+   "w": "准备",
+   "r": "zhǔnbèi",
+   "m": "to prepare",
+   "level": 2
+  },
+  {
+   "id": "hsk2:自己",
+   "w": "自己",
+   "r": "zìjǐ",
+   "m": "oneself",
+   "level": 2
+  },
+  {
+   "id": "hsk2:走",
+   "w": "走",
+   "r": "zǒu",
+   "m": "to walk",
+   "level": 2
+  },
+  {
+   "id": "hsk2:走路",
+   "w": "走路",
+   "r": "zǒulù",
+   "m": "to walk",
+   "level": 2
+  },
+  {
+   "id": "hsk2:足球",
+   "w": "足球",
+   "r": "zúqiú",
+   "m": "soccer, football",
+   "level": 2
+  },
+  {
+   "id": "hsk2:最",
+   "w": "最",
+   "r": "zuì",
+   "m": "most, -est",
+   "level": 2
+  },
+  {
+   "id": "hsk2:左",
+   "w": "左",
+   "r": "zuǒ",
+   "m": "left",
+   "level": 2
+  },
+  {
+   "id": "hsk2:左边",
+   "w": "左边",
+   "r": "zuǒbian",
+   "m": "left side",
+   "level": 2
+  }
+ ]
+}
